@@ -1,0 +1,24 @@
+# Python environments
+.python-version
+.venv
+
+# Python
+*.pyc
+*.egg-info
+
+# mkdocs documentation
+site/
+
+# MacOS artifacts
+.DS_Store
+
+# vscode settings
+.vscode/settings.json
+
+# privacy plugin cache
+.cache
+
+.local/
+
+# claude
+.claude/*.local.json

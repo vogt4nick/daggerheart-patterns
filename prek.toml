@@ -1,0 +1,92 @@
+exclude = "^src/assets/javascripts/mermaid.min.js"
+
+[[repos]]
+repo = "builtin"
+hooks = [
+  # readonly builtin hooks
+  { id = "check-added-large-files", args = ["--maxkb=100"] },
+  { id = "check-case-conflict" },
+  { id = "check-illegal-windows-names" },
+  { id = "check-json" },
+  { id = "check-json5" },
+  { id = "check-toml" },
+  { id = "check-vcs-permalinks" },
+  { id = "check-yaml", args = ["--allow-multiple-documents"] },
+  { id = "check-xml" },
+  { id = "check-symlinks" },
+  { id = "destroyed-symlinks" },
+  { id = "check-merge-conflict", args = ["--assume-in-merge"] },
+  { id = "check-executables-have-shebangs" },
+  { id = "check-shebang-scripts-are-executable" },
+  { id = "detect-private-key" },
+  # write hooks
+  { id = "end-of-file-fixer", exclude = ".yml$" },
+  {
+    id = "file-contents-sorter",
+    args = ["--unique"],
+    files = "^accepted-words.txt$"
+  },
+  { id = "fix-byte-order-marker" },
+  { id = "pretty-format-json", args = ["--indent=2"], exclude = "^.vscode" },
+  { id = "mixed-line-ending", args = ["--fix=lf"] },
+  { id = "trailing-whitespace", args = ["--markdown-linebreak-ext=md"] },
+]
+
+[[repos]]
+repo = "https://github.com/Lucas-C/pre-commit-hooks"
+rev = "v1.5.6"
+hooks = [{ id = "remove-tabs", args = ["--whitespaces-count=4"] }]
+
+[[repos]]
+repo = "https://github.com/sirosen/texthooks"
+rev = "1.0.0"
+hooks = [
+  { id = "fix-ligatures" },
+  { id = "fix-smartquotes" },
+  { id = "fix-spaces" },
+  { id = "fix-unicode-dashes" },
+]
+
+[[repos]]
+repo = "https://github.com/google/yamlfmt"
+rev = "v0.21.0"
+hooks = [{ id = "yamlfmt" }]
+
+[[repos]]
+repo = "https://github.com/codespell-project/codespell"
+rev = "v2.4.3"
+hooks = [{ id = "codespell", args = ["--ignore-words=accepted-words.txt"] }]
+
+[[repos]]
+repo = "https://github.com/hukkin/mdformat"
+rev = "1.0.0"
+
+[[repos.hooks]]
+id = "mdformat"
+args = ["--wrap", "80", "--number", "--keep-footnote-orphans"]
+additional_dependencies = [
+  "mdformat-footnote",
+  "mdformat-frontmatter",
+  "mdformat-gfm",
+  "mdformat-mkdocs",
+  "mdformat-simple-breaks",
+]
+
+[[repos]]
+repo = "local"
+
+[[repos.hooks]]
+id = "toml-format"
+name = "toml format"
+entry = "./scripts/tombi-format.sh"
+language = "system"
+pass_filenames = true
+files = ".toml"
+
+[[repos.hooks]]
+id = "zensical-build"
+name = "zensical build"
+entry = "./scripts/zensical-build.sh"
+language = "system"
+pass_filenames = false
+always_run = true

@@ -1,0 +1,13 @@
+#:schema https://www.schemastore.org/tombi.json
+
+toml-version = "v1.1.0"
+
+[format.rules]
+indent-width = 2
+line-width = 80
+string-quote-style = "double"
+
+[lint.rules]
+dotted-keys-out-of-order = "warn"
+key-empty = "error"
+tables-out-of-order = "warn"

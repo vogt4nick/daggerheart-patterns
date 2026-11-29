@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build site",
+      "type": "shell",
+      "command": "./scripts/zensical-build.sh",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "serve site",
+      "type": "shell",
+      "command": "./scripts/zensical-serve.sh",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      }
+    }
+  ]
+}

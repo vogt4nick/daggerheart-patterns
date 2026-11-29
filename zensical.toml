@@ -1,0 +1,73 @@
+[project]
+site_name = "Games Game Masters Master"
+site_url = "https://vogt4nick.github.io/games-game-masters-master"
+copyright = "&copy; 2026 Nick Vogt"
+docs_dir = "src"
+site_dir = "site"
+extra_css = ["assets/stylesheets/extra.css"]
+extra_javascript = [
+  "assets/javascripts/mermaid.min.js",
+  "assets/javascripts/mermaid.js",
+]
+
+[project.extra.cite]
+hebert_daggerheart_srd = """Hebert, Rob. ["Daggerheart System Reference Document."](https://www.daggerheart.com/srd/) *Darrington Press.* May 2025."""
+
+[project.validation]
+unresolved_references = false
+unused_footnotes = false
+
+[project.plugins.offline]
+
+[project.plugins.search]
+lang = "en"
+
+[project.theme]
+language = "en"
+features = [
+  "content.tabs.link",
+  "header.autohide",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.instant.progress",
+  "navigation.path",
+  "navigation.tracking",
+  "toc.follow",
+]
+
+[project.markdown_extensions.abbr]
+
+[project.markdown_extensions.admonition]
+
+[project.markdown_extensions.attr_list]
+
+[project.markdown_extensions.footnotes]
+
+[project.markdown_extensions.pymdownx.details]
+
+[project.markdown_extensions.pymdownx.escapeall]
+hardbreak = true
+
+[project.markdown_extensions.pymdownx.smartsymbols]
+
+[project.markdown_extensions.pymdownx.snippets]
+
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  {
+    name = "mermaid",
+    class = "mermaid",
+    format = "pymdownx.superfences.fence_code_format"
+  }
+]
+
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+
+[project.markdown_extensions.smarty]
+smart_dashes = true
+smart_quotes = true
+smart_ellipses = true
+
+[project.markdown_extensions.zensical.extensions.macros]
