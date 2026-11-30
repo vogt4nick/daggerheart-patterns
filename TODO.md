@@ -14,7 +14,7 @@ practices, rounded boxes our own patterns. ✓ marks a written page.
 flowchart LR
     subgraph Contract
         COL(["Collaborate at All Times ✓"])
-        HOG(["Hold On Gently"])
+        HOG(["Hold On Gently ✓"])
         PFO(["Play to Find Out What Happens"])
         META["Create a Meta Conversation ✓"]
         TRUST["Gain Your Players' Trust ✓"]
@@ -82,7 +82,7 @@ it can hurt. Without them, players hold back from investing.*
 ### SRD
 
 - [x] Collaborate At All Times, Especially In Conflict *(principle)*
-- [ ] Hold On Gently *(principle)*
+- [x] Hold On Gently *(principle)*
 - [ ] Play To Find Out What Happens *(principle)*
 - [x] Create a Meta Conversation *(practice)* (Collaborate At All Times)
 - [x] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
