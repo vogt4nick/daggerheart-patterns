@@ -17,7 +17,7 @@ flowchart LR
         HOG(["Hold On Gently"])
         PFO(["Play to Find Out What Happens"])
         META["Create a Meta Conversation ✓"]
-        TRUST["Gain Your Players' Trust"]
+        TRUST["Gain Your Players' Trust ✓"]
         REF["Re-frame Rather Than Reject"]
         COMP["Treat the Characters as Competent"]
         TTW["Tell Them What They Would Know ?"]
@@ -85,7 +85,7 @@ it can hurt. Without them, players hold back from investing.*
 - [ ] Hold On Gently *(principle)*
 - [ ] Play To Find Out What Happens *(principle)*
 - [x] Create a Meta Conversation *(practice)* (Collaborate At All Times)
-- [ ] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
+- [x] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
 - [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently)
 - [ ] Treat the Characters as Competent *(practice)*
 
