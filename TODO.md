@@ -22,6 +22,15 @@
 - [ ] Treat the Characters as Competent
 - [ ] Work in Moments and Montages
 
+## My Own
+
+- [ ] **Honor PCs' Agency.** Only a player may act on behalf of their character.
+    When the PC wishes to oppose a force, offer an action roll. e.g., when a
+    great flood threatens to sweep a PC downriver, the Player shall have the
+    opportunity to oppose the threat such as by fighting the current, keeping
+    their head above water, or signaling for help. Completes *Gain Your Players'
+    Trust* and *Treat the Characters as Competent*.
+
 ## How to Research these Pages
 
 Research interpretations of the pattern from each of the following sources. Then
