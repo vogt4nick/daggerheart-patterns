@@ -10,13 +10,13 @@ A Daggerheart pattern is a recurring table situation and the GM technique that
 resolves it.
 
 Aim for 250 words of prose, not counting frontmatter, headings, examples,
-diagrams or footnotes: about 30 for the context, 80 for the Problem, 100 for the
-Solution and 40 for Smaller patterns.
+diagrams or footnotes: about 30 for the larger patterns, 80 for the Problem, 100
+for the Solution and 40 for the smaller patterns.
 
 ## Page skeleton
 
 One pattern per file in `src/`, named in kebab case after the pattern
-(`face-from-home.md`).
+(`face-from-home.md`). SRD principles go in `src/srd-principles/`.
 
 ```markdown
 ---
@@ -26,7 +26,10 @@ tags:
 
 # <Pattern Name>
 
-This serves *Larger Pattern*. Use it when <the situation>.
+/// completes | *Larger Pattern*
+
+<What the larger pattern creates or leaves open, which is when to use this one.>
+///
 
 ## Problem
 
@@ -43,18 +46,17 @@ This serves *Larger Pattern*. Use it when <the situation>.
 > **GM:** <...>
 >
 > **<Character>'s player:** <...>
-
 ///
 
 /// example | <Another short title>
 
 <Optional: the solution taking a different shape.>
-
 ///
 
-## Smaller patterns
+/// completed-by | *Smaller Pattern*
 
-<Patterns that serve this one.>
+<A problem this solution creates or leaves open, and how the smaller pattern resolves it.>
+///
 ```
 
 ## Parts
@@ -83,11 +85,15 @@ changes a rating, because only he has the table evidence. An agent may propose a
 change but never make one. Raise a rating only after the pattern has held up
 across several sessions.
 
-**Context.** The lead paragraph under the H1, with no heading. Name the larger
-patterns this most directly serves ("This serves X and Y.") and say when to
-reach for it. Every pattern names at least one parent, and an SRD principle,
-practice or pitfall counts. Leave out patterns it only loosely serves. If there
-are many direct parents, the word budget flexes.
+**Larger patterns.** One `completes` block per parent, directly under the H1.
+Title it with the parent's name. In the body, say what the parent's solution
+creates or leaves open, which is when to reach for this pattern. Every pattern
+names at least one parent, and an SRD principle, practice or pitfall counts. The
+exception is a page for an SRD principle, which may be a root of the language:
+it has no `completes` block, and a lead paragraph cites the SRD and says when to
+use it instead. Links mark completion, not relatedness. Don't link a pattern
+because it's similar or useful nearby, because the site's search and index
+handle discovery. If there are many parents, the word budget flexes.
 
 **Problem.** Name the forces in tension and what each produces when it wins
 alone. Forces are specific to the pattern, so find them in the situation. In
@@ -122,8 +128,12 @@ campaign-specific material and don't count toward the 250 words. Each example
 must make sense to a reader who doesn't know the campaign, so introduce every
 character, place and object it relies on.
 
-**Smaller patterns.** Name the patterns that serve this one, with a short clause
-each on where it fits. Omit the section if there are none.
+**Smaller patterns.** One `completed-by` block per child, at the end of the
+page, with no heading. Title it with the child's name. In the body, name a
+problem this solution creates or leaves open, and how the child resolves it.
+Count plain detail only when the solution is incomplete without it. Links run
+both ways: the child has a `completes` block for this pattern, and the two
+bodies describe the same problem from either side.
 
 Pages have no discussion section. The examples show the pattern working, and the
 confidence tag says how well it has held up.
@@ -131,11 +141,12 @@ confidence tag says how well it has held up.
 ## Conventions
 
 **Admonitions.** Use PyMdown Blocks syntax (`/// example | Title`,
-`/// note | Title`), not `!!!` or `???`. Leave a blank line after the header and
-before the closing `///`, and keep titles short. Don't put indented options
-under the header, because the mdformat hook folds them into the title line.
-zensical.toml defines `example` as a collapsible details type, so
-`/// example | Title` renders collapsed without options.
+`/// note | Title`), not `!!!` or `???`. Keep the header on one line, even when
+a linked title runs past 80 characters; the mdformat hook leaves it alone. Leave
+a blank line after the header. The hook removes the one before the closing
+`///`. zensical.toml defines `example`, `completes` and `completed-by` as
+collapsible details types, so they render collapsed without options. The link
+blocks get their arrows and colours from `extra.css`.
 
 **Pronouns.** Give the generic roles on a page (the player, the GM) she and he,
 one each, and keep them for the whole page. Which role gets which is the
@@ -145,11 +156,12 @@ their own pronouns.
 
 ## Linking
 
-In body text, write pattern names in title case. Link a name once its page
-exists, as [Loaded Question](loaded-question.md). Set an unwritten pattern in
-italics, as *Loaded Question*. Name larger and smaller patterns even before
-they're written: italic names without an SRD footnote mark the gaps in the
-language.
+In body text and block titles, write pattern names in title case. Link a name
+once its page exists, as [Loaded Question](loaded-question.md). Set an unwritten
+pattern in italics, as *Loaded Question*. Name larger and smaller patterns even
+before they're written: italic names mark the gaps in the language. Link paths
+are relative to the file, so links out of `src/srd-principles/` start with
+`../`.
 
 Reuse an existing name, written or unwritten, wherever its field of
 relationships applies unchanged, even in a different situation. Search `src/`
@@ -157,16 +169,17 @@ first. If the field has to change, it's a different pattern. Invent a new name
 only if you can state its solution as one imperative instruction to the GM.
 
 GM principles, practices and pitfalls from the Daggerheart core rules can serve
-as larger patterns, such as *Ask Questions and Incorporate the Answers* or
-*Letting Scenes Drag*. Write them in italic title case, like unwritten patterns,
-and cite the SRD with a footnote. Put the footnote definition at the end of the
-file:
+as larger patterns, such as
+[Ask Questions and Incorporate the Answers](../src/srd-principles/ask-questions-and-incorporate-the-answers.md)
+or *Letting Scenes Drag*. Link and italicize them like any other pattern. Cite
+the SRD only on the principle's own page, with a footnote whose definition goes
+at the end of the file:
 
 ```markdown
-This serves *Ask Questions and Incorporate the Answers*.[^srd]
+One of the GM principles from the core rules,[^srd] and a root of the language.
 
 [^srd]: {{ cite.hebert_daggerheart_srd }}
 ```
 
-Patterns have no numbers and no fixed scale tiers. A pattern's larger and
-smaller links are its only place in the language.
+Patterns have no numbers and no fixed scale tiers. A pattern's `completes` and
+`completed-by` blocks are its only place in the language.

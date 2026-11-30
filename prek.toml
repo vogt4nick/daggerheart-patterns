@@ -66,9 +66,10 @@ id = "mdformat"
 args = ["--wrap", "80", "--number", "--keep-footnote-orphans"]
 additional_dependencies = [
   "mdformat-footnote",
-  "mdformat-frontmatter",
   "mdformat-gfm",
-  "mdformat-mkdocs",
+  # Unreleased PyMdown Blocks support; 5.3.0 wraps `///` headers. Swap for the
+  # first release that includes it.
+  "mdformat-mkdocs @ git+https://github.com/KyleKing/mdformat-mkdocs@f9fdef8596342c3dd9609d29f33db2ac57945aef",
   "mdformat-simple-breaks",
 ]
 

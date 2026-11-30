@@ -5,10 +5,11 @@ tags:
 
 # Face from Home
 
-This serves
-[Ask Questions and Incorporate the Answers](srd-principles/ask-questions-and-incorporate-the-answers.md).
-Use it when an arc needs someone from a PC's past and the player has named no
-one.
+/// completes | [Ask Questions and Incorporate the Answers](srd-principles/ask-questions-and-incorporate-the-answers.md)
+
+When the PC's arc needs someone from their past, the player's and GM's claims on
+that past and the arc collide.
+///
 
 ## Problem
 
@@ -39,11 +40,12 @@ that fits anyone: they've come to collect a debt Wren left behind.
 >
 > **GM:** Tam lowers his hood. "They hung that fire on my name, Wren. I've come
 > to collect. You're coming home to clear it."
-
 ///
 
-## Smaller patterns
+/// completed-by | *Loaded Question*
 
-*Loaded Question* supplies the constraint ("...and why does your hand go to your
-axe?"). It rules out the safe answer and tells the GM which way the agenda
-should cut: threat, temptation or grief.
+Asking who someone is invites the safe answer: an old friend, with nothing at
+stake. *Loaded Question* rules it out with the constraint ("...and why does your
+hand go to your axe?"), which also tells the GM which way the agenda should cut:
+threat, temptation or grief.
+///

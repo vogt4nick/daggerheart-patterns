@@ -54,7 +54,10 @@ in [WRITING-PATTERNS.md](WRITING-PATTERNS.md).
 
 **Downward links (smaller patterns)**
 :   The closing paragraph, which names the smaller patterns that complete this
-    one.
+    one. Each is a short instruction saying where the smaller pattern goes, and
+    many guard against a side effect of the solution: LIGHT ON TWO SIDES OF
+    EVERY ROOM warns that it can wreck POSITIVE OUTDOOR SPACE and ROOF LAYOUT,
+    and sends you to DEEP REVEALS to stop the glare its windows cause.
 
 ---
 
@@ -73,7 +76,12 @@ in [WRITING-PATTERNS.md](WRITING-PATTERNS.md).
 **Completion**
 :   A large pattern is incomplete until smaller patterns fill it in. A small
     pattern makes sense only inside the larger patterns it serves. Each pattern
-    sits between the ones it completes and the ones that complete it.
+    sits between the ones it completes and the ones that complete it. This is
+    the only relation links express. Alexander's example: IDENTIFIABLE
+    NEIGHBORHOOD is "incomplete, unless [it contains] an accessible green," and
+    the green is incomplete unless it contains TREE PLACES and a GARDEN WALL.
+    Often the larger solution is what creates the smaller problem: once a roof
+    has living space inside it, it needs DORMER WINDOWS.
 
 **Project language**
 :   The subset of patterns selected for one specific design, plus any new local

@@ -50,7 +50,6 @@ matters to anyone.
 > **GM:** Under a fallen shelf there's an empty case with the abbess's seal, the
 > right size for a book. Someone's been here recently, and they were looking for
 > the same thing you took.
-
 ///
 
 /// example | The wrong question, then the right one
@@ -70,14 +69,25 @@ its layout, but not what haunts it.
 >
 > **GM:** At the bottom of the stairs, every shelf is free of dust. A fresh
 > ledger lies open on the desk. Does anyone want to look closer?
-
 ///
 
-## Smaller patterns
+/// completed-by | [Face from Home](../face-from-home.md)
 
-[Face from Home](../face-from-home.md) asks the player for a person from her
-past when an arc needs one. *Loaded Question* supplies the frame. *Reframe
-Rather Than Reject* handles the answer that won't fit.
+When the arc needs someone from a PC's past, the player's claim on that past and
+yours on the arc collide. Face from Home splits them by tense.
+///
+
+/// completed-by | *Loaded Question*
+
+A leading question can still dictate the answer or allow a safe one. Loaded
+Question leads with a constraint instead.
+///
+
+/// completed-by | *Reframe Rather Than Reject*
+
+Some answers won't fit the world you've kept for yourself. Reframe Rather Than
+Reject bends them to fit.
+///
 
 [^srd]: {{ cite.hebert_daggerheart_srd }}
 

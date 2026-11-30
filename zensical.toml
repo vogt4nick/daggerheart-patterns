@@ -58,7 +58,11 @@ features = [
 [project.markdown_extensions.pymdownx.blocks.admonition]
 
 [project.markdown_extensions.pymdownx.blocks.details]
-types = [{ name = "example", class = "example" }]
+types = [
+  { name = "example", class = "example" },
+  { name = "completes", class = "completes" },
+  { name = "completed-by", class = "completed-by" },
+]
 
 [project.markdown_extensions.pymdownx.details]
 
