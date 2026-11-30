@@ -85,7 +85,7 @@ you. Gain Your Players' Trust earns that belief by keeping promises and owning
 mistakes.
 ///
 
-/// completed-by | *Create a Meta Conversation*
+/// completed-by | [Create a Meta Conversation](create-a-meta-conversation.md)
 
 Settling a contested ruling as a table needs a way to step out of the fiction.
 Create a Meta Conversation makes stepping out normal, so a player can raise a
