@@ -144,14 +144,14 @@ every hard move, in the fiction or in the tone of the narration.
     ["36. always say."](https://daily-apocalypse.com/daily-apocalypse/36-always-say)
     [*The Daily Apocalypse.*](https://daily-apocalypse.com/) 11 June 2017.
 
-    Source of the split channels. The MC always says "what honesty demands":
+    Source of the split channels. The GM always says "what honesty demands":
     "Always be scrupulous, even generous, with the truth. The players depend on
     you to give them real information they can really use." The same section
     applies it to the rules: "Don't chisel them, don't weasel, don't play
     gotcha." The principle "make your move, but misdirect" creates an illusion
     for the players without ever hiding NPCs' actions or developments in the
     world from the characters. The book couldn't be fetched, so these quotes
-    come from writeups and The Daily Apocalypse, which reads honesty as the MC
+    come from writeups and The Daily Apocalypse, which reads honesty as the GM
     "playing with you, not against you."
 
 [^underwood]: Starke, Spenser, et al., with

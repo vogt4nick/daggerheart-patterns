@@ -207,7 +207,7 @@ the players the signs for their own.
 
     Roleplaying is a conversation, and the rules only "mediate" it. The rule for
     moves is "to do it, do it": a move triggers only when a character does the
-    thing in the fiction. The MC's principles "make your move, but misdirect"
-    and "make your move, but never speak its name" keep the MC's own mechanics
+    thing in the fiction. The GM principles "make your move, but misdirect" and
+    "make your move, but never speak its name" keep the GM's own mechanics
     inside the fiction. The exact phrase "begin and end with the fiction" is
     Dungeon World's GM principle, which descends from these.

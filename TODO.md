@@ -19,7 +19,7 @@ flowchart LR
         META["Create a Meta Conversation ✓"]
         TRUST["Gain Your Players' Trust ✓"]
         REF["Re-frame Rather Than Reject"]
-        COMP["Treat the Characters as Competent"]
+        COMP["Treat the Characters as Competent ✓"]
         TTW["Tell Them What They Would Know ?"]
         DEEP("Decide How Deep the Water Runs")
         INK("Let the Ink Dry at the Table")
@@ -33,6 +33,7 @@ flowchart LR
         FILL(["Fill the World with Life, Wonder, and Danger"])
         CUR["Cultivate a Curious Table"]
         MOM["Work in Moments and Montages"]
+        CELEB("Celebrate the Player Characters ✓")
         WHO("Ask Who Arrived ✓")
         LQ("Loaded Question")
         FOLD("Fold Answers into the Unknown")
@@ -54,6 +55,7 @@ flowchart LR
 
     COL --> META --> DEEP
     COL --> TRUST
+    COL --> COMP
     TRUST --> INK
     TRUST --> AGENCY
     COMP --> AGENCY
@@ -65,6 +67,8 @@ flowchart LR
     ASK --> LQ
     ASK --> CUR --> FOLD
     BEF --> MOM --> LING
+    COL --> CELEB
+    COMP --> CELEB
 
     TRUST --> SHOW
     TRUST --> HELP
@@ -87,7 +91,7 @@ it can hurt. Without them, players hold back from investing.*
 - [x] Create a Meta Conversation *(practice)* (Collaborate At All Times)
 - [x] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
 - [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently)
-- [ ] Treat the Characters as Competent *(practice)*
+- [x] Treat the Characters as Competent *(practice)* (Collaborate At All Times)
 
 ### My Own
 
@@ -127,6 +131,9 @@ risk.*
 
 ### My Own
 
+- [x] **Celebrate the Player Characters.** (Treat the Characters as Competent;
+    Collaborate At All Times): Build problems from the world that call for what
+    each character does best, and cheer when the player solves one.
 - [x] **Ask Who Arrived.** (Ask Questions and Incorporate the Answers)
 - [ ] ***Loaded Question.*** (Ask Who Arrived): Named on two pages but not yet
     scoped.

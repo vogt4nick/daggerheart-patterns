@@ -150,7 +150,7 @@ worst a roll can do is something the table already agreed to.
     *Japanese Journal of Analog Role-Playing Game Studies* 1 (2020):
     35--47.
 
-    The MC principle "address yourself to the characters, not the players" keeps
+    The GM principle "address yourself to the characters, not the players" keeps
     the conversation in the world, which is why stepping out needs a clear exit
     and return. White traces Vincent Baker's change of mind on safety tools. In
     2013 he held that "for any competently designed game, if the X-Card is a

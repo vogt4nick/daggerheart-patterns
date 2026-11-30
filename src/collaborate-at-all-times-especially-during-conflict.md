@@ -88,6 +88,20 @@ you. Gain Your Players' Trust earns that belief by keeping promises and owning
 mistakes.
 ///
 
+/// completed-by | [Treat the Characters as Competent](treat-the-characters-as-competent.md)
+
+Playing adversaries to win means rolls that fail, and a failure narrated as a
+fumble turns a protagonist into a fool. Treat the Characters as Competent grants
+what's routine and finds the cause of any failure in the world.
+///
+
+/// completed-by | [Celebrate the Player Characters](celebrate-the-player-characters.md)
+
+Being a fan of the characters needs moments to cheer. Celebrate the Player
+Characters builds problems from the world that call for what each character does
+best, and cheers when the player solves one.
+///
+
 /// completed-by | [Create a Meta Conversation](create-a-meta-conversation.md)
 
 Settling a contested ruling as a table needs a way to step out of the fiction.
@@ -183,8 +197,8 @@ dispute before it festers.
     Games, 2016, "The Master of Ceremonies." See also the
     [2nd edition playbooks preview](http://apocalypse-world.com/AW2ndEdPlaybooksPreview.pdf).
 
-    Origin of the MC principle "be a fan of the players' characters," which
-    Dungeon World and Blades in the Dark adapted. The preview reminds the MC
+    Origin of the GM principle "be a fan of the players' characters," which
+    Dungeon World and Blades in the Dark adapted. The preview reminds the GM
     that "your job is to make Apocalypse World seem real and keep the
     characters' lives interesting, not deny the PCs bonuses."
 

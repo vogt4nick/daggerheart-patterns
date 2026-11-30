@@ -100,7 +100,7 @@ Reject bends them to fit.
     [*Apocalypse World.*](https://apocalypse-world.com/) 2nd ed. Lumpley
     Games, 2016, pp. 84--85.
 
-    Source of the MC principle "ask provocative questions and build on the
+    Source of the GM principle "ask provocative questions and build on the
     answers." Questions should provoke immediate, intimate detail. Gives three
     ways to build on an answer: add details and imagery of your own, refer to it
     later in play, and incorporate its implications into your own vision of the

@@ -154,7 +154,7 @@ Royal Herald.
     Characters have a harm countdown instead of hit points, and its segments
     mean something in the world: harm before 6:00 heals on its own, harm past
     9:00 gets worse untreated. Debilities name the injury before the penalty:
-    shattered, crippled, disfigured, broken. The MC principle "address yourself
+    shattered, crippled, disfigured, broken. The GM principle "address yourself
     to the characters, not the players" keeps the conversation in the world even
     while the rules run. The official PDFs couldn't be fetched, so the countdown
     details were checked against the writeup.
