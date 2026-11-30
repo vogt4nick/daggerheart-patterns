@@ -16,7 +16,8 @@ for the Solution and 40 for the smaller patterns.
 ## Page skeleton
 
 One pattern per file in `src/`, named in kebab case after the pattern
-(`ask-who-arrived.md`). SRD principles live there too, tagged `srd-principle`.
+(`ask-who-arrived.md`). SRD principles live there too, tagged `srd-principle`,
+and so do SRD best practices, tagged `srd-best-practice`.
 
 ```markdown
 ---
@@ -69,8 +70,9 @@ tags:
 Write it in title case in the H1.
 
 **Confidence tag.** One `confidence/` tag in frontmatter, no asterisks. SRD
-principle pages add `srd-principle`; no other tags for now. `tags_allowed` in
-zensical.toml enforces the list, and the build fails on any other tag.
+principle pages add `srd-principle`, and SRD best practice pages add
+`srd-best-practice`; no other tags for now. `tags_allowed` in zensical.toml
+enforces the list, and the build fails on any other tag.
 
 - `confidence/speculative`: the problem is real, and this is one workable
     arrangement.
@@ -170,9 +172,12 @@ only if you can state its solution as one imperative instruction to the GM.
 GM principles, practices and pitfalls from the Daggerheart core rules can serve
 as larger patterns, such as
 [Ask Questions and Incorporate the Answers](ask-questions-and-incorporate-the-answers.md)
-or *Letting Scenes Drag*. Link and italicize them like any other pattern. Cite
-the SRD only on the principle's own page, with a footnote whose definition goes
-at the end of the file:
+or *Letting Scenes Drag*. Link and italicize them like any other pattern.
+Principles are roots, and practices complete principles. Practices don't
+complete each other: none makes sense only inside another, so a link between two
+practices marks relatedness, not completion. Cite the SRD only on the
+principle's own page, with a footnote whose definition goes at the end of the
+file:
 
 ```markdown
 One of the GM principles from the core rules,[^srd] and a root of the language.

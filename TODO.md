@@ -10,7 +10,7 @@
 
 ## GM Best Practices
 
-- [ ] Bring the Game's Mechanics to Life
+- [x] Bring the Game's Mechanics to Life
 - [ ] Create a Meta Conversation
 - [ ] Cultivate a Curious Table
 - [ ] Cut to the Action

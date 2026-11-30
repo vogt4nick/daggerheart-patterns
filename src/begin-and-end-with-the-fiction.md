@@ -52,9 +52,9 @@ Bastian, a thief, is crossing the roofs above a guarded street.
 >
 > **Bastian's player:** 18 with Fear.
 >
-> **GM:** Success with Fear, so I take a Fear. You're across before the last
-> toll, but a tile slides off the ridge behind you and shatters in the street.
-> The guard looks up at the roofline and reaches for his whistle.
+> **GM:** You're across before the last toll, but a tile slides off the ridge
+> behind you and shatters in the street. The guard looks up at the roofline and
+> reaches for his whistle.
 ///
 
 /// example | Naked numbers, then the sandwich
@@ -89,6 +89,13 @@ Montages* decides which results earn a full sentence and which earn a word.
 A player who thinks in mechanics can stall when asked what his action looks
 like. *Help the Players Use the Game* shows him which actions the rules reward,
 so he can start from the fiction.
+///
+
+/// completed-by | [Bring the Game's Mechanics to Life](bring-the-games-mechanics-to-life.md)
+
+Between rolls, Hit Points, Stress, Hope and Fear still stand as bare numbers.
+Bring the Game's Mechanics to Life gives each one a sign in the world, and hands
+the players the signs for their own.
 ///
 
 [^srd]: {{ cite.hebert_daggerheart_srd }}
