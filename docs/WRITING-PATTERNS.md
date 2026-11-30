@@ -2,8 +2,8 @@
 
 How to draft a pattern page for this site. Terms are defined in
 [PATTERN-LANGUAGE-GLOSSARY.md](PATTERN-LANGUAGE-GLOSSARY.md). The reference
-pattern is [Face from Home](../src/face-from-home.md). When this guide and that
-page disagree, ask. If you can't ask, follow the guide and flag the
+pattern is [Ask Who Arrived](../src/ask-who-arrived.md). When this guide and
+that page disagree, ask. If you can't ask, follow the guide and flag the
 disagreement.
 
 A Daggerheart pattern is a recurring table situation and the GM technique that
@@ -16,7 +16,7 @@ for the Solution and 40 for the smaller patterns.
 ## Page skeleton
 
 One pattern per file in `src/`, named in kebab case after the pattern
-(`face-from-home.md`). SRD principles live there too, tagged `srd-principle`.
+(`ask-who-arrived.md`). SRD principles live there too, tagged `srd-principle`.
 
 ```markdown
 ---
@@ -63,7 +63,7 @@ tags:
 
 **Name.** Describe the arrangement you make, not the problem you have:
 
-- Face from Home, not "Player Has No NPCs"
+- Ask Who Arrived, not "Player Has No NPCs"
 - Loaded Question, not "Bland Answers"
 
 Write it in title case in the H1.
@@ -96,13 +96,13 @@ because it's similar or useful nearby, because the site's search and index
 handle discovery. If there are many parents, the word budget flexes.
 
 **Problem.** Name the forces in tension and what each produces when it wins
-alone. Forces are specific to the pattern, so find them in the situation. In
-Face from Home, GM framing alone overwrites the player's past. Player authorship
+alone. Forces are specific to the pattern, so find them in the situation. In Ask
+Who Arrived, GM framing alone overwrites the player's past. Player authorship
 alone, asked out of fiction, gets a summary instead of a scene. Write it as
 prose, without labels or lists.
 
 **Solution.** Instructions to the GM, in the imperative throughout, that fix the
-field of relationships and nothing more. In Face from Home the field is: past
+field of relationships and nothing more. In Ask Who Arrived the field is: past
 authored by the player, present agenda by the GM, person already in the scene.
 Leave everything else to the GM. Don't explain how each force is satisfied. If a
 reader can't see it, rewrite the solution. Add a Mermaid diagram when the field

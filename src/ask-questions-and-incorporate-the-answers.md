@@ -72,10 +72,10 @@ its layout, but not what haunts it.
 > ledger lies open on the desk. Does anyone want to look closer?
 ///
 
-/// completed-by | [Face from Home](face-from-home.md)
+/// completed-by | [Ask Who Arrived](ask-who-arrived.md)
 
 When the arc needs someone from a PC's past, the player's claim on that past and
-yours on the arc collide. Face from Home splits them by tense.
+yours on the arc collide. Ask Who Arrived splits them by tense.
 ///
 
 /// completed-by | *Loaded Question*

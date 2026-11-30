@@ -3,7 +3,7 @@ tags:
   - confidence/probable
 ---
 
-# Face from Home
+# Ask Who Arrived
 
 /// completes | [Ask Questions and Incorporate the Answers](ask-questions-and-incorporate-the-answers.md)
 
