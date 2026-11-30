@@ -39,7 +39,7 @@ from the player or the character, ask before the world answers it.[^rehm] When
 no one knows a rule and looking it up would stall the scene, rule now, call the
 ruling provisional, and check it at the break.[^alexander]
 
-/// example | The duke's toll
+/// example | Step out to share what the character knows
 
 Mara, a rogue who grew up on the city docks, is negotiating a bridge toll with
 Duke Aldric in his hall.
@@ -60,7 +60,7 @@ Duke Aldric in his hall.
 > **Mara's player:** "Of course, your grace. Protection is expensive."
 ///
 
-/// example | The cellar
+/// example | Honor the pause, then step back in
 
 At the first session, the table agreed that anyone can say "pause" to step out,
 no reason needed. Now Joss, a guardian, and Pell, a rogue, have caught a cultist

@@ -37,7 +37,7 @@ they didn't earn or a defeat they couldn't avoid.[^rehm] When a ruling is
 contested, stop and negotiate it in the open, with yourself as facilitator, then
 go back to playing the adversary hard.[^underwood]
 
-/// example | The marsh
+/// example | Cheer the save, then press the attack
 
 The party is escorting Hale, a witness, through a marsh. A cult assassin has
 been tracking them since the ferry.
@@ -58,7 +58,7 @@ been tracking them since the ferry.
 > other side.
 ///
 
-/// example | The wagon
+/// example | Concede a fair objection, then attack another way
 
 Wren, a ranger, is fighting a brute on a muddy road beside an overturned cart
 and a loaded wagon.

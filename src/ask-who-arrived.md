@@ -27,7 +27,7 @@ Frame a scene where someone from the PC's past has already arrived. Ask who they
 are, adding one constraint that sets the emotional charge. Attach the agenda to
 the answer. Let the player choose who it is, never whether it happens.
 
-/// example | The passenger on the ferry
+/// example | Frame the arrival, then ask who it is
 
 Wren's player has named no family. Before the session, the GM preps an agenda
 that fits anyone: they've come to collect a debt Wren left behind.

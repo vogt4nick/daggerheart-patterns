@@ -41,7 +41,7 @@ tags:
 
 <The field of relationships, as instructions.>
 
-/// example | <Short title>
+/// example | <What the GM does, in the imperative>
 
 <Optional: one line of setup.>
 
@@ -50,7 +50,7 @@ tags:
 > **<Character>'s player:** <...>
 ///
 
-/// example | <Another short title>
+/// example | <What the GM does differently here>
 
 <Optional: the solution taking a different shape.>
 ///
@@ -134,8 +134,10 @@ pattern.
 and players say and do at the table, in order, as dialogue with bold speaker
 labels (**GM:**, **Wren's player:**) inside a blockquote. One line of setup or
 prep may come first, outside the quote. Don't summarize what happened. Give each
-example its own collapsed `/// example` block with a title that tells them
-apart. Add another example when the solution takes a different shape in it.
+example its own collapsed `/// example` block. Title it with what the GM does in
+it, in the imperative and in sentence case ("Frame the arrival, then ask who it
+is"), so the titles tell the examples apart. Add another example when the
+solution takes a different shape in it.
 
 Invented examples are fine, but any mechanic an example mentions must match SRD
 2.0. Check it with the rules skill. Examples are the only place for

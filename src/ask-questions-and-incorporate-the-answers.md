@@ -36,7 +36,7 @@ still remembers giving it, and let its implications change the world.[^baker]
 End your own descriptions with a question too, so everyone's picture of the
 scene stays the same.[^bell]
 
-/// example | The monastery
+/// example | Ask for a memory, then bring it back
 
 The party approaches a ruined monastery. The GM prepped the ruin, but not why it
 matters to anyone.
@@ -54,7 +54,7 @@ matters to anyone.
 > the same thing you took.
 ///
 
-/// example | The wrong question, then the right one
+/// example | Re-ask a flat question as a leading one
 
 The party has crossed the Ashen Wastes to reach a buried archive. The GM prepped
 its layout, but not what haunts it.

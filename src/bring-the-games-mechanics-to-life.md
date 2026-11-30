@@ -39,7 +39,7 @@ them.[^underwood] Bring your own mechanics to life first. Then hand the players
 theirs: when one marks Stress, spends Hope or marks an Armor Slot, ask what it
 looks like.[^shea][^underwood]
 
-/// example | Reading the bear
+/// example | Size the sign to the damage
 
 Tobin, a warrior, and Esk, a ranger, are fighting a bear in a pine wood. Its
 damage thresholds are 9 and 17.
@@ -60,7 +60,7 @@ damage thresholds are 9 and 17.
 > leg!
 ///
 
-/// example | The captain's gate
+/// example | Ask what a spent Hope looks like
 
 Sefa, a bard who once served at court, is trying to talk a gate captain into
 opening the city gate for the refugees behind her. One of her Experiences is

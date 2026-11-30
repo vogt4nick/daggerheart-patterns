@@ -37,7 +37,7 @@ roll.[^bell][^lumpley] When a mechanic moves first, such as a Fear spend or a
 countdown, give it a cause in the fiction and land its effect there, without
 naming it.[^baker]
 
-/// example | The rooftop
+/// example | Ask what it looks like before the roll
 
 Bastian, a thief, is crossing the roofs above a guarded street.
 
@@ -58,7 +58,7 @@ Bastian, a thief, is crossing the roofs above a guarded street.
 > reaches for his whistle.
 ///
 
-/// example | Naked numbers, then the sandwich
+/// example | Wrap the numbers in what happened
 
 Mira, a Guardian, is holding a doorway shut against a brute with a maul. She
 jammed the maul into the doorframe a moment ago.

@@ -36,7 +36,7 @@ whichever way it cuts.[^harper] When you notice you've misspoken, say so at
 once.[^shea][^underwood] Back up to the choice the player made on your error,
 and let him choose: make it again, or keep your words as the truth.[^alexander]
 
-/// example | The portcullis
+/// example | Keep the promise you made before the roll
 
 Pell, a rogue, is fleeing the city watch at night. The GM's prep has the watch
 catch the party at the gate, so their captain can question them.
@@ -51,7 +51,7 @@ catch the party at the gate, so their captain can question them.
 > a lantern, and for a heartbeat she sees your face.
 ///
 
-/// example | The crossbows
+/// example | Own a misstatement and let the player choose
 
 Ilse, a ranger, is fighting three cultists in a ruined chapel. Earlier, the GM
 described them as armed with knives and clubs, but their stat block gives them
