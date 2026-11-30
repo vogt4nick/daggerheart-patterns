@@ -50,7 +50,7 @@ Bastian, a thief, is crossing the roofs above a guarded street.
 >
 > **GM:** The bell will cover your footsteps. Finesse, with advantage.
 >
-> **Bastian's player:** Eighteen, but the Fear die is higher.
+> **Bastian's player:** 18 with Fear.
 >
 > **GM:** Success with Fear, so I take a Fear. You're across before the last
 > toll, but a tile slides off the ridge behind you and shatters in the street.
