@@ -5,7 +5,7 @@ tags:
 
 # Face from Home
 
-/// completes | [Ask Questions and Incorporate the Answers](srd-principles/ask-questions-and-incorporate-the-answers.md)
+/// completes | [Ask Questions and Incorporate the Answers](ask-questions-and-incorporate-the-answers.md)
 
 When the PC's arc needs someone from their past, the player's and GM's claims on
 that past and the arc collide.

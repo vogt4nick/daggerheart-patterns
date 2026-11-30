@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - srd-principle
 ---
 
 # Ask Questions and Incorporate the Answers
@@ -71,7 +72,7 @@ its layout, but not what haunts it.
 > ledger lies open on the desk. Does anyone want to look closer?
 ///
 
-/// completed-by | [Face from Home](../face-from-home.md)
+/// completed-by | [Face from Home](face-from-home.md)
 
 When the arc needs someone from a PC's past, the player's claim on that past and
 yours on the arc collide. Face from Home splits them by tense.

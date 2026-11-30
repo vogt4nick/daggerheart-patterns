@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - srd-principle
 ---
 
 # Begin and End with the Fiction

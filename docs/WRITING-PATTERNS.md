@@ -16,7 +16,7 @@ for the Solution and 40 for the smaller patterns.
 ## Page skeleton
 
 One pattern per file in `src/`, named in kebab case after the pattern
-(`face-from-home.md`). SRD principles go in `src/srd-principles/`.
+(`face-from-home.md`). SRD principles live there too, tagged `srd-principle`.
 
 ```markdown
 ---
@@ -68,9 +68,9 @@ tags:
 
 Write it in title case in the H1.
 
-**Confidence tag.** One `confidence/` tag in frontmatter, no asterisks, and no
-other tags for now. `tags_allowed` in zensical.toml enforces the list, and the
-build fails on any other tag.
+**Confidence tag.** One `confidence/` tag in frontmatter, no asterisks. SRD
+principle pages add `srd-principle`; no other tags for now. `tags_allowed` in
+zensical.toml enforces the list, and the build fails on any other tag.
 
 - `confidence/speculative`: the problem is real, and this is one workable
     arrangement.
@@ -160,8 +160,7 @@ In body text and block titles, write pattern names in title case. Link a name
 once its page exists, as [Loaded Question](loaded-question.md). Set an unwritten
 pattern in italics, as *Loaded Question*. Name larger and smaller patterns even
 before they're written: italic names mark the gaps in the language. Link paths
-are relative to the file, so links out of `src/srd-principles/` start with
-`../`.
+are relative to the file.
 
 Reuse an existing name, written or unwritten, wherever its field of
 relationships applies unchanged, even in a different situation. Search `src/`
@@ -170,7 +169,7 @@ only if you can state its solution as one imperative instruction to the GM.
 
 GM principles, practices and pitfalls from the Daggerheart core rules can serve
 as larger patterns, such as
-[Ask Questions and Incorporate the Answers](../src/srd-principles/ask-questions-and-incorporate-the-answers.md)
+[Ask Questions and Incorporate the Answers](ask-questions-and-incorporate-the-answers.md)
 or *Letting Scenes Drag*. Link and italicize them like any other pattern. Cite
 the SRD only on the principle's own page, with a footnote whose definition goes
 at the end of the file:

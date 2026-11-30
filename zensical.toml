@@ -29,6 +29,7 @@ tags_allowed = [
   "confidence/absolute",
   "confidence/probable",
   "confidence/speculative",
+  "srd-principle",
 ]
 
 [project.theme]
