@@ -12,14 +12,14 @@ game experience._[^srd]
 /// completes | [Begin and End with the Fiction](begin-and-end-with-the-fiction.md)
 
 Begin and End with the Fiction lands each result in the world. Between rolls,
-Hit Points, Stress, Hope and Fear still sit on the table as bare numbers, and
-half of them are on the players' sheets.
+Hit Points, Stress, Hope and Fear still sit as bare numbers on sheets and in
+token piles, and half of them belong to the players.
 ///
 
 ## Problem
 
 Hit Points, Stress, Hope and Fear govern what the characters can still do, and
-the players live in the fiction. The two have to agree. If the system wins
+the players live in the fiction. The two have to agree. If the mechanics win
 alone, the tokens become bookkeeping, and no one roleplays while pushing
 them.[^alexander] If the fiction wins alone, the bear staggers on every hit, and
 no one can tell whether it's about to fall.[^rehm][^bell] The players also copy

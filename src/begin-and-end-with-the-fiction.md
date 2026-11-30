@@ -12,14 +12,14 @@ or the GM's Fear.
 
 ## Problem
 
-Mechanics give the fiction stakes and uncertainty, and the fiction tells the
-table what a roll is for. If mechanics win alone, the game becomes a board game.
-Players announce rolls instead of actions,[^rehm] and the GM reads out numbers
-and skips the narration.[^shea] A mechanic picked first and colored in afterward
-muddles the scene,[^harper] clever positioning never pays off, and play floats
-above a world no roll changes.[^lumpley] If the fiction wins alone, the dice
-only confirm what the GM already decided.[^bell] A purist reading fails too. A
-player who reaches for an Experience is making a choice about his
+Mechanics give the fiction consequences and uncertainty, and the fiction tells
+the table what a roll is for. If mechanics win alone, the game becomes a board
+game. Players announce rolls instead of actions,[^rehm] and the GM reads out
+numbers and skips the narration.[^shea] A mechanic picked first and colored in
+afterward muddles the scene,[^harper] clever positioning never pays off, and
+play floats above a world no roll changes.[^lumpley] If the fiction wins alone,
+the dice only confirm what the GM already decided.[^bell] A purist reading fails
+too. A player who reaches for an Experience is making a choice about his
 character,[^alexander] and a Fear spend or a countdown can rightly move
 first.[^lumpley]
 

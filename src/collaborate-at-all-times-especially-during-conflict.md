@@ -20,8 +20,8 @@ side.[^shea] If opposition wins alone, the GM plays to win, which is trivial for
 whoever controls the world.[^alexander] Players who expect punishment withdraw:
 they stop taking risks and stop contributing to the story. If allegiance wins
 alone, the GM pulls punches and hands out victories no one earned,[^rehm] and
-the threat goes slack.[^lumpley] The two pull hardest against each other during
-conflict, at a hard move or a disputed ruling.
+the threat goes slack.[^lumpley] The two pull hardest against each other at a
+hard move or a contested ruling.
 
 ## Solution
 
@@ -29,12 +29,12 @@ Sit in two seats. In the fiction, play each adversary to win by its own motives
 and capabilities, and present the danger honestly.[^harper] Give the opposition
 many hands, rivals with their own goals rather than one will that wants the
 party dead.[^alexander] Let the rules carry the threat: spend the Fear the dice
-give you, so danger comes from the system and not your mood.[^lumpley] At the
+give you, so danger comes from the mechanics and not your mood.[^lumpley] At the
 table, be a fan of the characters. Ask what each player intends, help him get
 there, and cheer when he beats you.[^shea][^baker][^harper] Never give a victory
-they didn't earn or a defeat they couldn't avoid.[^rehm] When a conflict leaves
-the fiction, such as a disputed ruling, stop and settle it in the open, with
-yourself as facilitator, then go back to playing the adversary hard.[^underwood]
+they didn't earn or a defeat they couldn't avoid.[^rehm] When a ruling is
+contested, stop and negotiate it in the open, with yourself as facilitator, then
+go back to playing the adversary hard.[^underwood]
 
 /// example | The marsh
 
@@ -86,9 +86,9 @@ mistakes.
 
 /// completed-by | *Create a Meta Conversation*
 
-Settling a conflict as a table needs a way to step out of the fiction. Create a
-Meta Conversation makes stepping out normal, so a player can raise a dispute
-before it festers.
+Settling a contested ruling as a table needs a way to step out of the fiction.
+Create a Meta Conversation makes stepping out normal, so a player can raise a
+dispute before it festers.
 ///
 
 [^srd]: {{ cite.hebert_daggerheart_srd }}
