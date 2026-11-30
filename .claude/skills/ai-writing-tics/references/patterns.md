@@ -1,6 +1,6 @@
 # Pattern Catalog
 
-26 patterns, grouped into four categories. Each entry: definition, one BAD
+29 patterns, grouped into four categories. Each entry: definition, one BAD
 example, at least two GOOD rewrites.
 
 ## Table of contents
@@ -23,7 +23,8 @@ hollow conclusion 19. Semantic null filler
 
 **Stance and register** 20. Hedge words 21. Overconfidence bias 22.
 Double-qualifier stacking 23. LIWC stance profile (elevated analytical/cognitive
-markers) 24. Third-person distancing 25. Em-dash overuse 26. Uniform prosody
+markers) 24. Third-person distancing 25. Em-dash overuse 26. Uniform prosody 27.
+Fronted subordinate clause 28. Missing topic sentence 29. Parataxis
 
 ## Syntactic constructions
 
@@ -111,7 +112,8 @@ demand."
 
 Defaulting to "Firstly," "Moreover," "In contrast," "On the other hand," "To
 conclude" as connective tissue regardless of whether the logical relationship
-between sentences actually calls for them.
+between sentences actually calls for them. This is the usual overcorrection for
+29, parataxis: name the specific relation instead.
 
 **BAD:** "Firstly, sales grew. Moreover, costs fell. In contrast, headcount
 stayed flat. To conclude, margins improved."
@@ -375,3 +377,68 @@ up by noon."
 
 **GOOD (b):** "Monday's meeting covered two things: budget and timeline. It ran
 an hour."
+
+### 27. Fronted subordinate clause
+
+Opening sentence after sentence with a subordinate clause ("If X, ...", "When X,
+...", "Once X, ...", "Because X, ...") before the main clause. Each one delays
+the claim and makes the reader hold a condition in mind first. A tic when it's
+the default sentence shape. Put the main clause first, or turn the condition
+into the subject.
+
+**BAD:** "If the GM keeps the Difficulty secret, the player spends blind. When
+she fails, she can't tell whether it was fair. Once the number is said, it can't
+move."
+
+**GOOD (a):** "A secret Difficulty leaves the player spending blind, and she
+can't tell whether a failure was fair. Don't move the number after you've said
+it."
+
+**GOOD (b):** "The player spends blind against a secret Difficulty and can't
+tell whether her failure was fair."
+
+Its opposite is 29, parataxis. Don't fix one by producing the other.
+
+### 28. Missing topic sentence
+
+A paragraph that lists symptoms, cases or examples and never states the claim
+they support, leaving the reader to infer it. Open the paragraph with a thesis
+that names the claim or tension, then let each sentence serve it. This is a
+paragraph-level failure; for unstated relations between adjacent sentences, see
+29\.
+
+**BAD:** "A secret Difficulty leaves the player guessing whether a Hope is worth
+spending. A GM who announces every number pulls attention to the math. A
+Difficulty of 18 on a beggar tells the table he's an assassin."
+
+**GOOD (a):** "The player needs the Difficulty to make her choices, but the
+number can tell her more than her character knows. A secret Difficulty leaves
+her guessing whether a Hope is worth spending. Yet a Difficulty of 18 on a
+beggar tells the table he's an assassin."
+
+**GOOD (b):** "Hiding the Difficulty and announcing it both fail the player. A
+hidden one leaves her guessing whether a Hope is worth spending. An announced
+one can reveal a disguised assassin."
+
+### 29. Parataxis
+
+Adjacent sentences that each state a claim with nothing saying how they relate:
+cause, contrast, consequence or concession. The reader has to guess, and the
+prose reads as halting and disjoint. Editing out other tics often produces it,
+because cutting a flourish also cuts the connection it carried.
+
+Flag it only when the relation matters to the argument and isn't obvious.
+Parataxis is fine in narration, in steps of a procedure, and wherever the order
+alone makes the relation clear. The fix is the specific connective that states
+the relation ("but," "so," "because," "which means") or a merged sentence. A
+generic transition is not a fix; that's 7, the overcorrection. Its opposite,
+subordination as a reflex, is 27.
+
+**BAD:** "A secret Difficulty leaves the player guessing. A GM who announces
+every number pulls attention to the math."
+
+**GOOD (a):** "A secret Difficulty leaves the player guessing, but a GM who
+announces every number pulls attention to the math."
+
+**GOOD (b):** "The player spends Hope before she rolls, so a secret Difficulty
+leaves her guessing whether the spend is worth it."

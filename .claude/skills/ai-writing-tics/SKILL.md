@@ -1,6 +1,6 @@
 ---
 name: ai-writing-tics
-description: Detect and rewrite AI-writing tics---negative parallelism ("it's not X, it's Y"), false ranges ("not just X, but Y"), tricolons, throat-clearing preambles, hedge stacking, em-dash overuse, weasel-word attribution, bold-term list format, and 18 other catalogued patterns. Use this skill whenever the user asks to edit, tighten, "humanize," or "de-AI-ify" a piece of writing, asks to remove clichés or filler, asks why a draft "sounds like ChatGPT," or hands over a draft (email, post, report, essay) for a general edit pass---even if they don't name the patterns explicitly. Also use when the user asks to review their own or someone else's writing for these specific tics by name.
+description: Detect and rewrite AI-writing tics---negative parallelism ("it's not X, it's Y"), false ranges ("not just X, but Y"), tricolons, throat-clearing preambles, hedge stacking, em-dash overuse, weasel-word attribution, bold-term list format, and 21 other catalogued patterns. Use this skill whenever the user asks to edit, tighten, "humanize," or "de-AI-ify" a piece of writing, asks to remove clichés or filler, asks why a draft "sounds like ChatGPT," or hands over a draft (email, post, report, essay) for a general edit pass---even if they don't name the patterns explicitly. Also use when the user asks to review their own or someone else's writing for these specific tics by name.
 ---
 
 # AI Writing Tics: Detector & Rewriter
@@ -22,7 +22,7 @@ thing is this actually saying, and can I say that instead?*
 ## Workflow
 
 1. **Read the full catalog first.** Open `references/patterns.md` before editing
-    anything---it has all 26 patterns, each with a bad example and two good
+    anything---it has all 29 patterns, each with a bad example and two good
     rewrites. Skim the table of contents, don't just wing it from memory of
     pattern names.
 2. **Pass over the text once per category**, not once per sentence---it's easier
@@ -65,5 +65,5 @@ thing is this actually saying, and can I say that instead?*
 ## Reference
 
 - `references/patterns.md`---the full catalog: definition, one BAD example, and
-    at least two GOOD rewrites for each of the 26 patterns, grouped by syntactic
+    at least two GOOD rewrites for each of the 29 patterns, grouped by syntactic
     constructions, lexical tics, discourse-level patterns, and stance/register.
