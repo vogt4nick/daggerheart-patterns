@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/probable
+  - tier/attachment
 ---
 
 # Ask Who Arrived

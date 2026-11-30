@@ -2,6 +2,7 @@
 tags:
   - confidence/absolute
   - srd-principle
+  - tier/contract
 ---
 
 # Collaborate at All Times, Especially During Conflict

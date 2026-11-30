@@ -2,6 +2,7 @@
 tags:
   - confidence/absolute
   - srd-principle
+  - tier/attachment
 ---
 
 # Begin and End with the Fiction

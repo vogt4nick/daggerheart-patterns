@@ -31,6 +31,9 @@ tags_allowed = [
   "confidence/speculative",
   "srd-best-practice",
   "srd-principle",
+  "tier/attachment",
+  "tier/contract",
+  "tier/stakes",
 ]
 
 [project.theme]

@@ -2,6 +2,7 @@
 tags:
   - confidence/absolute
   - srd-best-practice
+  - tier/stakes
 ---
 
 # Bring the Game's Mechanics to Life

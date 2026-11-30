@@ -2,6 +2,7 @@
 tags:
   - confidence/absolute
   - srd-principle
+  - tier/attachment
 ---
 
 # Ask Questions and Incorporate the Answers

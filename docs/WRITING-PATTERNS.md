@@ -23,6 +23,7 @@ and so do SRD best practices, tagged `srd-best-practice`.
 ---
 tags:
   - confidence/speculative
+  - tier/attachment
 ---
 
 # <Pattern Name>
@@ -71,8 +72,9 @@ Write it in title case in the H1.
 
 **Confidence tag.** One `confidence/` tag in frontmatter, no asterisks. SRD
 principle pages add `srd-principle`, and SRD best practice pages add
-`srd-best-practice`; no other tags for now. `tags_allowed` in zensical.toml
-enforces the list, and the build fails on any other tag.
+`srd-best-practice`. Every page also takes one `tier/` tag; no other tags for
+now. `tags_allowed` in zensical.toml enforces the list, and the build fails on
+any other tag.
 
 - `confidence/speculative`: the problem is real, and this is one workable
     arrangement.
@@ -86,6 +88,17 @@ already worked at the table before being written down. After that, only Nick
 changes a rating, because only he has the table evidence. An agent may propose a
 change but never make one. Raise a rating only after the pattern has held up
 across several sessions.
+
+**Tier tag.** Tag each page with the tier it builds. Each tier creates the
+problem the next one solves: players invest only in a game they trust, and
+stakes need an attachment to threaten.
+
+- `tier/contract`: makes the game trustworthy, by fixing what's settled, what's
+    fair and how far it can hurt.
+- `tier/attachment`: gets the players invested in the fiction.
+- `tier/stakes`: puts an attachment at risk where the players can see it.
+
+Completion never runs back up a tier.
 
 **Larger patterns.** One `completes` block per parent, directly under the H1.
 Title it with the parent's name. In the body, say what the parent's solution

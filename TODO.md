@@ -1,35 +1,174 @@
-## GM Principles
+## Tiers
 
-- [x] Ask Questions and Incorporate the Answers
-- [x] Begin and End with the Fiction
-- [x] Collaborate At All Times, Especially In Conflict
-- [ ] Fill the World with Life, Wonder, and Danger
-- [ ] Hold On Gently
-- [ ] Make Every Roll Carry Weight
-- [ ] Play To Find Out What Happens
+Tiers run Contract → Attachment → Stakes. Each tier creates the problem the next
+one solves: players invest only in a game they trust, and stakes need an
+attachment to threaten. SRD principles and practices are patterns like any
+other, placed by what they build. Completion never runs back up a tier.
 
-## GM Best Practices
+Parents in parentheses are proposed; a pattern without one is a candidate root.
 
-- [x] Bring the Game's Mechanics to Life
-- [ ] Create a Meta Conversation
-- [ ] Cultivate a Curious Table
-- [ ] Cut to the Action
-- [ ] Gain Your Players' Trust
-- [ ] Ground the World in Motive
-- [ ] Help the Players Use the Game
-- [ ] Keep the Story Moving Forward
-- [ ] Re-frame Rather Than Reject
-- [ ] Treat the Characters as Competent
-- [ ] Work in Moments and Montages
+Arrows read "is completed by." Stadiums are SRD principles, rectangles SRD
+practices, rounded boxes our own patterns. ✓ marks a written page.
 
-## My Own
+```mermaid
+flowchart LR
+    subgraph Contract
+        COL(["Collaborate at All Times ✓"])
+        HOG(["Hold On Gently"])
+        PFO(["Play to Find Out What Happens"])
+        META["Create a Meta Conversation"]
+        TRUST["Gain Your Players' Trust"]
+        REF["Re-frame Rather Than Reject"]
+        COMP["Treat the Characters as Competent"]
+        TTW["Tell Them What They Would Know ?"]
+        DEEP("Decide How Deep the Water Runs")
+        INK("Let the Ink Dry at the Table")
+        AGENCY("Honor PCs' Agency")
+        ROAD("Offer More Than One Road to the Truth")
+        REJ("Save Rejection for Realigning the Table")
+    end
+    subgraph Attachment
+        ASK(["Ask Questions and Incorporate the Answers ✓"])
+        BEF(["Begin and End with the Fiction ✓"])
+        FILL(["Fill the World with Life, Wonder, and Danger"])
+        CUR["Cultivate a Curious Table"]
+        MOM["Work in Moments and Montages"]
+        WHO("Ask Who Arrived ✓")
+        LQ("Loaded Question")
+        FOLD("Fold Answers into the Unknown")
+        LING("Linger Where They Linger")
+    end
+    subgraph Stakes
+        ROLL(["Make Every Roll Carry Weight"])
+        MOTIVE["Ground the World in Motive"]
+        HELP["Help the Players Use the Game"]
+        MECH["Bring the Game's Mechanics to Life ✓"]
+        MOVE["Keep the Story Moving Forward"]
+        CUT["Cut to the Action"]
+        PLAIN("Put Threats in Plain Sight")
+        SHOW("Show the Threat")
+        ODDS("Tell Them the Odds")
+        ANGLE("Give a New Angle a New Roll")
+        BREATHE("Let Success Breathe")
+    end
 
+    COL --> META --> DEEP
+    COL --> TRUST
+    TRUST --> INK
+    TRUST --> AGENCY
+    COMP --> AGENCY
+    TTW --> ROAD
+    HOG --> REF --> REJ
+    REF --> ASK
+
+    ASK --> WHO --> LQ
+    ASK --> LQ
+    ASK --> CUR --> FOLD
+    BEF --> MOM --> LING
+
+    TRUST --> SHOW
+    TRUST --> HELP
+    BEF --> HELP --> ODDS
+    BEF --> MECH --> BREATHE
+    FILL --> MOTIVE --> PLAIN
+    ROLL --> MOVE --> ANGLE
+```
+
+## Contract
+
+*Patterns that make the game trustworthy: what's fixed, what's fair, and how far
+it can hurt. Without them, players hold back from investing.*
+
+### SRD
+
+- [x] Collaborate At All Times, Especially In Conflict *(principle)*
+- [ ] Hold On Gently *(principle)*
+- [ ] Play To Find Out What Happens *(principle)*
+- [ ] Create a Meta Conversation *(practice)* (Collaborate At All Times)
+- [ ] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
+- [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently)
+- [ ] Treat the Characters as Competent *(practice)*
+
+### My Own
+
+- [ ] **Decide How Deep the Water Runs.** (Create a Meta Conversation): Set how
+    far consequences can go separately for each campaign.
+- [ ] **Let the Ink Dry at the Table.** (Gain Your Players' Trust): Once prep
+    reaches the table, it's binding. Change it only when play has made it
+    contradictory.
 - [ ] **Honor PCs' Agency.** Only a player may act on behalf of their character.
     When the PC wishes to oppose a force, offer an action roll. e.g., when a
     great flood threatens to sweep a PC downriver, the Player shall have the
     opportunity to oppose the threat such as by fighting the current, keeping
     their head above water, or signaling for help. Completes *Gain Your Players'
     Trust* and *Treat the Characters as Competent*.
+- [ ] **Offer More Than One Road to the Truth.** (Tell Them What They Would
+    Know): Put a core revelation behind a roll only if at least two other clues
+    lead to it. Give obvious details without a roll.
+- [ ] **Save Rejection for Realigning the Table.** (Reframe Rather than Reject):
+    Reframe every contribution. Reject one only to get the table back on the
+    same page.
+
+## Attachment
+
+*Patterns that get the players invested in the fiction, by letting them author
+it and spending time where they care. Without them, there's nothing to put at
+risk.*
+
+### SRD
+
+- [x] Ask Questions and Incorporate the Answers *(principle)* (Re-frame Rather
+    Than Reject)
+- [x] Begin and End with the Fiction *(principle)*
+- [ ] Fill the World with Life, Wonder, and Danger *(principle)*
+- [ ] Cultivate a Curious Table *(practice)* (Ask Questions and Incorporate the
+    Answers)
+- [ ] Work in Moments and Montages *(practice)* (Begin and End with the Fiction)
+
+### My Own
+
+- [x] **Ask Who Arrived.** (Ask Questions and Incorporate the Answers)
+- [ ] ***Loaded Question.*** (Ask Who Arrived): Named on two pages but not yet
+    scoped.
+- [ ] **Fold Answers into the Unknown.** (Cultivate a Curious Table): Ask open
+    questions about the world. If an answer touches an unrevealed or anonymous
+    part of prep, use it as either a red herring or the new truth.
+- [ ] **Linger Where They Linger.** (Work in Moments and Montages): Spend time
+    on whatever the player lingers on, and montage what they skip past.
+
+## Stakes
+
+*Patterns that put attachments at risk where the players can see it, so every
+decision is an informed one and its outcome lands.*
+
+### SRD
+
+- [ ] Make Every Roll Carry Weight *(principle)*
+- [ ] Ground the World in Motive *(practice)* (Fill the World with Life, Wonder,
+    and Danger)
+- [ ] Help the Players Use the Game *(practice)* (Begin and End with the
+    Fiction; Gain Your Players' Trust)
+- [x] Bring the Game's Mechanics to Life *(practice)* (Begin and End with the
+    Fiction)
+- [ ] Keep the Story Moving Forward *(practice)* (Make Every Roll Carry Weight)
+- [ ] Cut to the Action *(practice)*
+
+### My Own
+
+- [ ] **Put Threats in Plain Sight.** (Ground the World in Motive): Prefer
+    threats the PC can see. Give every hidden threat a countdown, and show the
+    countdown unless surprise helps the scene.
+- [ ] **Show the threat.** (Gain Your Players' Trust): Warn before every hard
+    move, either in the fiction or through the tone of your narration.
+- [ ] **Tell Them the Odds.** (Help the Players Use the Game): Say the
+    Difficulty before every roll, keep Fear in view, and share adversary stats.
+- [ ] **Give a New Angle a New Roll.** (Keep the Story Moving Forward): A retry
+    needs a changed approach and usually costs something. Don't offer one if the
+    failure has already moved the story on.
+- [ ] **Let Success Breathe.** (Bring the Game's Mechanics to Life): Take the
+    spotlight only when a rules trigger gives it to you or you spend Fear to
+    interrupt. After a success with Hope, show how the world reacts and hand the
+    spotlight back.
 
 ## How to Research these Pages
 
