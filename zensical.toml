@@ -17,6 +17,8 @@ hebert_daggerheart_srd = """Hebert, Rob. ["Daggerheart System Reference Document
 unresolved_references = false
 unused_footnotes = false
 
+[project.plugins.awesome-nav]
+
 [project.plugins.offline]
 
 [project.plugins.search]

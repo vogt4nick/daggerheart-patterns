@@ -5,8 +5,10 @@ tags:
 
 # Face from Home
 
-This serves *Ask Questions and Incorporate the Answers*.[^srd] Use it when an
-arc needs someone from a PC's past and the player has named no one.
+This serves
+[Ask Questions and Incorporate the Answers](srd-principles/ask-questions-and-incorporate-the-answers.md).
+Use it when an arc needs someone from a PC's past and the player has named no
+one.
 
 ## Problem
 
@@ -45,5 +47,3 @@ that fits anyone: they've come to collect a debt Wren left behind.
 *Loaded Question* supplies the constraint ("...and why does your hand go to your
 axe?"). It rules out the safe answer and tells the GM which way the agenda
 should cut: threat, temptation or grief.
-
-[^srd]: {{ cite.hebert_daggerheart_srd }}
