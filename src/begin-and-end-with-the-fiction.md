@@ -12,8 +12,8 @@ or the GM's Fear.
 
 ## Problem
 
-Mechanics give the fiction stakes and uncertainty. The fiction tells the table
-what a roll is for. If mechanics win alone, the game becomes a board game.
+Mechanics give the fiction stakes and uncertainty, and the fiction tells the
+table what a roll is for. If mechanics win alone, the game becomes a board game.
 Players announce rolls instead of actions,[^rehm] and the GM reads out numbers
 and skips the narration.[^shea] A mechanic picked first and colored in afterward
 muddles the scene,[^harper] clever positioning never pays off, and play floats
