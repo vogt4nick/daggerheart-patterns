@@ -7,6 +7,9 @@ tags:
 
 # Begin and End with the Fiction
 
+_Use the fiction to drive mechanics, then connect the mechanics back to the
+fiction._[^srd]
+
 One of the GM principles from the core rules,[^srd] and a root of the language.
 Use it whenever a mechanic is about to touch the scene, whether a player's roll
 or the GM's Fear.

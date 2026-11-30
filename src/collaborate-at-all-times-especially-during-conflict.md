@@ -7,6 +7,9 @@ tags:
 
 # Collaborate at All Times, Especially During Conflict
 
+_The PCs are the protagonists of the campaign; antagonism between player and GM
+should exist only in the fiction._[^srd]
+
 One of the GM principles from the core rules,[^srd] and a root of the language.
 Use it whenever the GM is about to oppose the party, whether with an adversary,
 a Fear spend or a ruling.

@@ -7,6 +7,9 @@ tags:
 
 # Ask Questions and Incorporate the Answers
 
+_Ensuring that the players' ideas are included results in a narrative that
+supports the whole group's creativity._[^srd]
+
 One of the GM principles from the core rules,[^srd] and a root of the language.
 Use it whenever the GM is about to invent something a player could invent
 instead.
