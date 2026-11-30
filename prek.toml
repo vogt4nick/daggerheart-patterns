@@ -63,6 +63,8 @@ rev = "1.0.0"
 
 [[repos.hooks]]
 id = "mdformat"
+# Abbreviation definitions must stay one per line, unwrapped and unescaped.
+exclude = "^includes/glossary.md$"
 args = ["--wrap", "80", "--number", "--keep-footnote-orphans"]
 additional_dependencies = [
   "mdformat-footnote",

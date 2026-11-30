@@ -74,6 +74,7 @@ hardbreak = true
 [project.markdown_extensions.pymdownx.smartsymbols]
 
 [project.markdown_extensions.pymdownx.snippets]
+auto_append = ["includes/glossary.md"]
 
 [project.markdown_extensions.pymdownx.superfences]
 custom_fences = [
