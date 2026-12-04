@@ -43,6 +43,22 @@ billing."
 **GOOD (b):** "We changed how we charge customers: usage-based billing instead
 of flat tiers."
 
+The same move works at paragraph scale: defining a concept by what fails without
+it. A series of "without X, ..." cases leaves the reader to infer what X does.
+State what X gives and why it matters; a failure case may follow as
+illustration, never stand in for the definition.
+
+**BAD:** "Without the contract, the player assumes the GM will soften failure.
+Without attachment, nobody cares who's at risk. Without stakes, the player is
+guessing."
+
+**GOOD (a):** "The contract tells players what they can count on, so they risk
+investing. Attachment gives them something of their own to lose. Stakes show
+them what a decision risks before they make it."
+
+**GOOD (b):** "Each tier supplies what the next one spends: the contract earns
+trust, attachment invests on that trust, and stakes put the investment at risk."
+
 ### 2. False range ("not just X, but Y")
 
 A close cousin of negative parallelism -- inflates a claim by pairing it with a
