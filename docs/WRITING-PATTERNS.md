@@ -95,7 +95,8 @@ stakes need an attachment to threaten.
 
 - `tier/contract`: makes the game trustworthy, by fixing what's settled, what's
     fair and how far it can hurt.
-- `tier/attachment`: gets the players invested in the fiction.
+- `tier/attachment`: gets the players invested in the fiction or in their
+    characters' mechanics.
 - `tier/stakes`: puts an attachment at risk where the players can see it.
 
 Completion never runs back up a tier.

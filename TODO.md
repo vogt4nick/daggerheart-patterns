@@ -126,9 +126,9 @@ it can hurt. Without them, players hold back from investing.*
 
 ## Attachment
 
-*Patterns that get the players invested in the fiction, by letting them author
-it and spending time where they care. Without them, there's nothing to put at
-risk.*
+*Patterns that get the players invested in the fiction or in their characters'
+mechanics, by letting them author it and spending time where they care. Without
+them, there's nothing to put at risk.*
 
 ### SRD
 
