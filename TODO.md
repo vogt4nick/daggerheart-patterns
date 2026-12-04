@@ -26,6 +26,8 @@ flowchart LR
         AGENCY("Honor PCs' Agency")
         ROAD("Offer More Than One Road to the Truth")
         REJ("Save Rejection for Realigning the Table")
+        IMPROV("Prep What You Can't Improvise")
+        SIT("Prep Situations, Not Plots")
     end
     subgraph Attachment
         ASK(["Ask Questions and Incorporate the Answers ✓"])
@@ -61,6 +63,8 @@ flowchart LR
     COMP --> AGENCY
     TTW --> ROAD
     HOG --> REF --> REJ
+    PFO --> IMPROV
+    PFO --> SIT
     REF --> ASK
 
     ASK --> WHO --> LQ
@@ -112,6 +116,13 @@ it can hurt. Without them, players hold back from investing.*
 - [ ] **Save Rejection for Realigning the Table.** (Reframe Rather than Reject):
     Reframe every contribution. Reject one only to get the table back on the
     same page.
+- [ ] **Prep What You Can't Improvise.** (Play to Find Out What Happens): Prep
+    only what the next session can reach and you can't produce well at the
+    table, such as stat blocks and clues that must stay consistent. Leave the
+    rest to improvisation.
+- [ ] **Prep Situations, Not Plots.** (Play to Find Out What Happens): Prep
+    what's true and what each party will do if nobody interferes, never what
+    will happen.
 
 ## Attachment
 
