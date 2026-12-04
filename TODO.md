@@ -15,7 +15,7 @@ flowchart LR
     subgraph Contract
         COL(["Collaborate at All Times ✓"])
         HOG(["Hold On Gently ✓"])
-        PFO(["Play to Find Out What Happens"])
+        PFO(["Play to Find Out What Happens ✓"])
         META["Create a Meta Conversation ✓"]
         TRUST["Gain Your Players' Trust ✓"]
         REF["Re-frame Rather Than Reject"]
@@ -91,7 +91,7 @@ it can hurt. Without them, players hold back from investing.*
 
 - [x] Collaborate At All Times, Especially In Conflict *(principle)*
 - [x] Hold On Gently *(principle)*
-- [ ] Play To Find Out What Happens *(principle)*
+- [x] Play To Find Out What Happens *(principle)*
 - [x] Create a Meta Conversation *(practice)* (Collaborate At All Times)
 - [x] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
 - [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently)
