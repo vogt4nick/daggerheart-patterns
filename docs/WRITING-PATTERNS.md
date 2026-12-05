@@ -89,9 +89,8 @@ changes a rating, because only he has the table evidence. An agent may propose a
 change but never make one. Raise a rating only after the pattern has held up
 across several sessions.
 
-**Tier tag.** Tag each page with the tier it builds. Each tier creates the
-problem the next one solves: players invest only in a game they trust, and
-stakes need an attachment to threaten.
+**Tier tag.** Tag each page with the tier it builds. Place it with the test
+under "Contract, attachment, stakes" in the README.
 
 - `tier/contract`: makes the game trustworthy, by fixing what's settled, what's
     fair and how far it can hurt.

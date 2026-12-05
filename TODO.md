@@ -1,9 +1,8 @@
 ## Tiers
 
-Tiers run Contract → Attachment → Stakes. Each tier creates the problem the next
-one solves: players invest only in a game they trust, and stakes need an
-attachment to threaten. SRD principles and practices are patterns like any
-other, placed by what they build. Completion never runs back up a tier.
+Tiers run Contract → Attachment → Stakes. A tier grades what a pattern builds;
+the README gives the test for placing it. SRD principles and practices are
+patterns like any other. Completion never runs back up a tier.
 
 Parents in parentheses are proposed; a pattern without one is a candidate root.
 
