@@ -188,11 +188,10 @@ GM principles, practices and pitfalls from the Daggerheart core rules can serve
 as larger patterns, such as
 [Ask Questions and Incorporate the Answers](ask-questions-and-incorporate-the-answers.md)
 or *Letting Scenes Drag*. Link and italicize them like any other pattern.
-Principles are roots, and practices complete principles. Practices don't
-complete each other: none makes sense only inside another, so a link between two
-practices marks relatedness, not completion. Cite the SRD only on the
-principle's own page, with a footnote whose definition goes at the end of the
-file:
+Principles are roots. Practices complete principles, and a practice can complete
+another practice when it makes sense only inside that practice. Cite the SRD
+only on the principle's own page, with a footnote whose definition goes at the
+end of the file:
 
 ```markdown
 One of the GM principles from the core rules,[^srd] and a root of the language.
