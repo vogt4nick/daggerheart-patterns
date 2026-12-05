@@ -93,6 +93,13 @@ Water Runs* settles before the campaign how far consequences can go, so the
 worst a roll can do is something the table already agreed to.
 ///
 
+/// completed-by | *Save Rejection for Realigning the Table*
+
+You can use the signal too, and stepping out to refuse a player's contribution
+is its most tempting misuse. *Save Rejection for Realigning the Table* keeps
+refusal for the moments the table no longer shares one picture of the game.
+///
+
 [^srd]: {{ cite.hebert_daggerheart_srd }}
 
 [^harper]: Harper, John. [*Blades in the Dark.*](https://bladesinthedark.com/)

@@ -17,7 +17,6 @@ flowchart LR
         PFO(["Play to Find Out What Happens ✓"])
         META["Create a Meta Conversation ✓"]
         TRUST["Gain Your Players' Trust ✓"]
-        REF["Re-frame Rather Than Reject"]
         COMP["Treat the Characters as Competent ✓"]
         TTW["Tell Them What They Would Know ?"]
         DEEP("Decide How Deep the Water Runs")
@@ -30,6 +29,7 @@ flowchart LR
     end
     subgraph Attachment
         ASK(["Ask Questions and Incorporate the Answers ✓"])
+        REF["Re-frame Rather Than Reject"]
         BEF(["Begin and End with the Fiction ✓"])
         FILL(["Fill the World with Life, Wonder, and Danger"])
         CUR["Cultivate a Curious Table"]
@@ -55,17 +55,18 @@ flowchart LR
     end
 
     COL --> META --> DEEP
+    META --> REJ
     COL --> TRUST
     COL --> COMP
     TRUST --> INK
     TRUST --> AGENCY
     COMP --> AGENCY
     TTW --> ROAD
-    HOG --> REF --> REJ
+    HOG --> REF
     PFO --> IMPROV
     PFO --> SIT
-    REF --> ASK
 
+    ASK --> REF
     ASK --> WHO --> LQ
     ASK --> LQ
     ASK --> CUR --> FOLD
@@ -93,7 +94,6 @@ it can hurt. Without them, players hold back from investing.*
 - [x] Play To Find Out What Happens *(principle)*
 - [x] Create a Meta Conversation *(practice)* (Collaborate At All Times)
 - [x] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
-- [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently)
 - [x] Treat the Characters as Competent *(practice)* (Collaborate At All Times)
 
 ### My Own
@@ -112,9 +112,8 @@ it can hurt. Without them, players hold back from investing.*
 - [ ] **Offer More Than One Road to the Truth.** (Tell Them What They Would
     Know): Put a core revelation behind a roll only if at least two other clues
     lead to it. Give obvious details without a roll.
-- [ ] **Save Rejection for Realigning the Table.** (Reframe Rather than Reject):
-    Reframe every contribution. Reject one only to get the table back on the
-    same page.
+- [ ] **Save Rejection for Realigning the Table.** (Create a Meta Conversation):
+    Reject a contribution only to get the table back on the same page.
 - [ ] **Prep What You Can't Improvise.** (Play to Find Out What Happens): Prep
     only what the next session can reach and you can't produce well at the
     table, such as stat blocks and clues that must stay consistent. Leave the
@@ -131,8 +130,9 @@ them, there's nothing to put at risk.*
 
 ### SRD
 
-- [x] Ask Questions and Incorporate the Answers *(principle)* (Re-frame Rather
-    Than Reject)
+- [x] Ask Questions and Incorporate the Answers *(principle)*
+- [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently; Ask Questions
+    and Incorporate the Answers)
 - [x] Begin and End with the Fiction *(principle)*
 - [ ] Fill the World with Life, Wonder, and Danger *(principle)*
 - [ ] Cultivate a Curious Table *(practice)* (Ask Questions and Incorporate the
