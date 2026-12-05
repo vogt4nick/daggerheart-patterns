@@ -19,6 +19,13 @@ unused_footnotes = false
 
 [project.plugins.awesome-nav]
 
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+
+[project.plugins.llmstxt.sections]
+Overview = ["index.md"]
+Patterns = ["patterns/*.md"]
+
 [project.plugins.offline]
 
 [project.plugins.search]
