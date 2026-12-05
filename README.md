@@ -68,8 +68,7 @@ players take it only as far as they trust the game.[^jalexander]
 
 Attachment is the investment itself. A player can attach to a person she
 authored, a place she keeps returning to, or her character's build, and at my
-table the mechanics count as much as the fiction. Attachment forms first and
-small, before anything threatens it.[^rehm]
+table the mechanics count as much as the fiction.
 
 Stakes put an attachment at risk where the player can see it. She knows what a
 decision could cost and believes the loss can happen, so she weighs the choice
@@ -81,13 +80,23 @@ flowchart LR
     A -->|investment| S["Stakes<br/>what they could lose"]
 ```
 
-Each tier supplies what the next one spends, and completion follows the same
-direction: a smaller pattern sits in its parent's tier or a later one.
+A tier grades each pattern by what it builds. Tiers don't decide which patterns
+complete which; the links do.
+
+To place a pattern, ask what the player loses without it. If she stops trusting
+the game, it's contract. If she loses something she has invested in, it's
+attachment. If she can no longer see what a decision could cost, it's stakes. If
+more than one fits, take the loss the player would notice first. A pattern never
+sits in an earlier tier than any of its parents.
+
+The tiers also say where to look when play goes flat. Check the contract first
+when players won't invest, and check that something they care about is at risk
+when decisions feel weightless.
 
 Over four sessions, a player has restored the inn her character won at cards: a
 new roof, an herb garden, a taproom floor she laid by hand. When the spring melt
 swells the river, she has her character dig a trench through the garden to turn
-the water away from the inn. The GM tells her a failed roll floods the
+the water away from the inn. The GM tells her a failure with Fear floods the
 taproom,[^baker][^harper] and the table holds its breath. She trusts that a
 failure will cost the floor and nothing more (contract), she laid that floor
 (attachment), and she knows what the roll can cost before she makes it (stakes).
@@ -140,10 +149,8 @@ contains.[^alexander] On the site, dotted terms show their definitions on hover.
     29 June 2017.
 
     Source of attachment as the precondition for stakes: "If the player hadn't
-    cared about the NPC, the scene would have had no weight." Attachment can't
-    be forced and may take time: "Some people need time for the character to
-    become real to them, but then they get super attached." The earlier post is
-    the source of visible stakes: "At a very basic level, information turns
+    cared about the NPC, the scene would have had no weight." The earlier post
+    is the source of visible stakes: "At a very basic level, information turns
     random actions into meaningful choices."
 
 [^baker]: Baker, D. Vincent, and Meguey Baker.
