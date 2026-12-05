@@ -17,11 +17,9 @@ flowchart LR
         PFO(["Play to Find Out What Happens ✓"])
         META["Create a Meta Conversation ✓"]
         TRUST["Gain Your Players' Trust ✓"]
-        COMP["Treat the Characters as Competent ✓"]
         TTW["Tell Them What They Would Know ?"]
         DEEP("Decide How Deep the Water Runs")
         INK("Let the Ink Dry at the Table")
-        AGENCY("Honor PCs' Agency")
         ROAD("Offer More Than One Road to the Truth")
         REJ("Save Rejection for Realigning the Table")
         IMPROV("Prep What You Can't Improvise")
@@ -30,6 +28,7 @@ flowchart LR
     subgraph Attachment
         ASK(["Ask Questions and Incorporate the Answers ✓"])
         REF["Re-frame Rather Than Reject"]
+        COMP["Treat the Characters as Competent ✓"]
         BEF(["Begin and End with the Fiction ✓"])
         FILL(["Fill the World with Life, Wonder, and Danger"])
         CUR["Cultivate a Curious Table"]
@@ -39,6 +38,7 @@ flowchart LR
         LQ("Loaded Question")
         FOLD("Fold Answers into the Unknown")
         LING("Linger Where They Linger")
+        AGENCY("Honor PCs' Agency")
     end
     subgraph Stakes
         ROLL(["Make Every Roll Carry Weight"])
@@ -94,7 +94,6 @@ it can hurt. Without them, players hold back from investing.*
 - [x] Play To Find Out What Happens *(principle)*
 - [x] Create a Meta Conversation *(practice)* (Collaborate At All Times)
 - [x] Gain Your Players' Trust *(practice)* (Collaborate At All Times)
-- [x] Treat the Characters as Competent *(practice)* (Collaborate At All Times)
 
 ### My Own
 
@@ -103,12 +102,6 @@ it can hurt. Without them, players hold back from investing.*
 - [ ] **Let the Ink Dry at the Table.** (Gain Your Players' Trust): Once prep
     reaches the table, it's binding. Change it only when play has made it
     contradictory.
-- [ ] **Honor PCs' Agency.** Only a player may act on behalf of their character.
-    When the PC wishes to oppose a force, offer an action roll. e.g., when a
-    great flood threatens to sweep a PC downriver, the Player shall have the
-    opportunity to oppose the threat such as by fighting the current, keeping
-    their head above water, or signaling for help. Completes *Gain Your Players'
-    Trust* and *Treat the Characters as Competent*.
 - [ ] **Offer More Than One Road to the Truth.** (Tell Them What They Would
     Know): Put a core revelation behind a roll only if at least two other clues
     lead to it. Give obvious details without a roll.
@@ -125,14 +118,15 @@ it can hurt. Without them, players hold back from investing.*
 ## Attachment
 
 *Patterns that get the players invested in the fiction or in their characters'
-mechanics, by letting them author it and spending time where they care. Without
-them, there's nothing to put at risk.*
+mechanics, or protect what they've invested. Without them, there's nothing to
+put at risk.*
 
 ### SRD
 
 - [x] Ask Questions and Incorporate the Answers *(principle)*
 - [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently; Ask Questions
     and Incorporate the Answers)
+- [x] Treat the Characters as Competent *(practice)* (Collaborate At All Times)
 - [x] Begin and End with the Fiction *(principle)*
 - [ ] Fill the World with Life, Wonder, and Danger *(principle)*
 - [ ] Cultivate a Curious Table *(practice)* (Ask Questions and Incorporate the
@@ -144,6 +138,12 @@ them, there's nothing to put at risk.*
 - [x] **Celebrate the Player Characters.** (Treat the Characters as Competent;
     Collaborate At All Times): Build problems from the world that call for what
     each character does best, and cheer when the player solves one.
+- [ ] **Honor PCs' Agency.** Only a player may act on behalf of their character.
+    When the PC wishes to oppose a force, offer an action roll. e.g., when a
+    great flood threatens to sweep a PC downriver, the Player shall have the
+    opportunity to oppose the threat such as by fighting the current, keeping
+    their head above water, or signaling for help. Completes *Gain Your Players'
+    Trust* and *Treat the Characters as Competent*.
 - [x] **Ask Who Arrived.** (Ask Questions and Incorporate the Answers)
 - [ ] ***Loaded Question.*** (Ask Who Arrived): Named on two pages but not yet
     scoped.

@@ -2,7 +2,7 @@
 tags:
   - confidence/absolute
   - srd-best-practice
-  - tier/contract
+  - tier/attachment
 ---
 
 # Treat the Characters as Competent
