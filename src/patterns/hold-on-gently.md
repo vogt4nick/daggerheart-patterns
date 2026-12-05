@@ -62,11 +62,11 @@ filling in her backstory.
 > **Sorrel's player:** That's her. Green fire is her signal to me.
 ///
 
-/// completed-by | *Re-frame Rather Than Reject*
+/// completed-by | [Re-frame Rather Than Reject](re-frame-rather-than-reject.md)
 
 Holding tight to what the table has built on means some player contributions
-will collide with it. *Re-frame Rather Than Reject* reshapes the contribution to
-fit.
+will collide with it. Re-frame Rather Than Reject keeps what the player wants
+and reshapes the detail that collides.
 ///
 
 [^srd]: {{ cite.hebert_daggerheart_srd }}

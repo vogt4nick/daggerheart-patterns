@@ -27,7 +27,7 @@ flowchart LR
     end
     subgraph Attachment
         ASK(["Ask Questions and Incorporate the Answers ✓"])
-        REF["Re-frame Rather Than Reject"]
+        REF["Re-frame Rather Than Reject ✓"]
         COMP["Treat the Characters as Competent ✓"]
         BEF(["Begin and End with the Fiction ✓"])
         FILL(["Fill the World with Life, Wonder, and Danger"])
@@ -124,7 +124,7 @@ put at risk.*
 ### SRD
 
 - [x] Ask Questions and Incorporate the Answers *(principle)*
-- [ ] Re-frame Rather Than Reject *(practice)* (Hold On Gently; Ask Questions
+- [x] Re-frame Rather Than Reject *(practice)* (Hold On Gently; Ask Questions
     and Incorporate the Answers)
 - [x] Treat the Characters as Competent *(practice)* (Collaborate At All Times)
 - [x] Begin and End with the Fiction *(principle)*
