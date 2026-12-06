@@ -1,78 +1,57 @@
 # Daggerheart Patterns
 
-*Daggerheart Patterns* is a pattern language for making
-[Daggerheart](https://www.daggerheart.com/) more fun.
+A shared story is alive when the people at the table feel it is theirs: every
+choice has weight, and when the session ends the room is quiet for a moment
+before anyone speaks.
 
-A building can pass every inspection and still be a place no one wants to live.
-The code keeps the stairs from killing you. Where the window seat goes is
-outside its jurisdiction.
+Everyone who has sat at a living table knows this quality and its absence.
+Getting there reliably, at any table, is the hard part.
 
-Software learned the same lesson. A program can compile without a single error
-and still be a tangle no one dares to touch, because the compiler only checks
-that the code is valid. It has no opinion on whether the next programmer can
-change it. Engineers adapted the architect Christopher Alexander's idea and
-called the results design patterns.
+It should not depend on the right group, or on one GM who carries it all in her
+head and cannot say how. That craft can be taught.
 
-Daggerheart's system does the compiler's job. Battle Points, damage thresholds
-and the Fear economy tell you whether a fight is built and run correctly. They
-don't tell you when to end a fight whose outcome is already settled. Nor do they
-tell you how to open an arc when the player has named no one from her past.
-
-GMs solve those problems at real tables again and again, and mostly keep the
-solutions in their heads. *Daggerheart Patterns* is a language of those
-solutions: a problem that keeps coming back, the forces inside it, and a
-solution exact about the relationships that matter and silent about the rest, so
-I can use it a thousand times without ever building it the same way
-twice.[^alexander]
+*Daggerheart Patterns* is a language of that craft for
+[Daggerheart](https://www.daggerheart.com/): a recurring problem, the forces
+inside it, and a solution exact about the right relationships, so I can use it a
+thousand times without ever playing it the same way twice.[^alexander]
 
 ## Who it's for
 
-I write these patterns for myself, to run Daggerheart at my own table. Alexander
-called his book one possible pattern language, and said a healthy society has as
-many pattern languages as it has people.[^alexander] This one is mine: one GM,
-one system, one group of players. I play Daggerheart and D&D regularly and
-little else, so I can vouch only for what I've watched work in Daggerheart.
-That's why the title names the game, and why only evidence from my table moves a
-pattern's confidence rating. You're welcome to read along. Expect the
-fundamentals to go unexplained and the taste to be mine.
+I write these patterns for my own table: one GM and one group of players.
+Alexander called his book one possible pattern language and said a healthy
+society has as many as it has people.[^alexander] This one is mine. I play
+Daggerheart and D&D regularly and little else, so only evidence from my table
+moves a pattern's confidence rating. The title names the game for the same
+reason.
 
 ## How the patterns fit together
 
 GM techniques depend on one another.
 [Ask Who Arrived](https://vogt4nick.github.io/daggerheart-patterns/patterns/ask-who-arrived/)
-works only at a table that already follows
+works only at a table already following
 [Ask Questions and Incorporate the Answers](https://vogt4nick.github.io/daggerheart-patterns/patterns/ask-questions-and-incorporate-the-answers/),
 and it creates a problem of its own: the player may name someone safe, which
-*Loaded Question* solves. Alexander built his language to record dependencies
-like these, so that smaller patterns complete larger ones and a building made
-from them holds together as a whole.[^alexander] This site borrows that
-structure along with the page format.
+*Loaded Question* solves. Smaller patterns complete larger ones.[^alexander]
 
-Patterns link only by completion. Each one sits between the larger patterns it
-helps complete and the smaller patterns that complete it, and a larger pattern
-isn't finished until the smaller ones are in place. The GM principles from the
-core rules are the roots. Read the language from large to small, and don't try
-to use all of it: before a session, pick the few patterns that session needs,
-larger ones first. A name in italics marks a pattern I haven't written yet, and
-the gaps show where the language is still growing.
+Patterns link by completion. Each one sits between larger and smaller ones.
+Build from the bottom up. Read the language from large to small. Before a
+session, pick the few patterns the session needs, larger ones first. A name in
+italics marks a pattern not yet written.
 
 ### Contract, attachment, stakes
 
-Every pattern builds one of three tiers, in this order: contract, attachment,
-stakes.
+Every pattern belongs to one of three tiers.
 
-The contract tells the players what they can count on: what's settled stays
-settled, consequences go only as far as the table agreed, and contested moments
-get resolved the way the table expects. Investing is a risk, and at my table
-players take it only as far as they trust the game.[^jalexander]
+The contract is three promises: what's settled stays settled, consequences go
+only as far as the table agreed, and contested moments resolve the way the table
+expects. Players invest only as far as they trust the game.[^jalexander]
 
-Attachment is the investment itself. A player can attach to a person she
-authored, a place she keeps returning to, or her character's build, and at my
-table the mechanics count as much as the fiction.
+Attachment is the investment itself. A player attaches to a person she authored
+or a place she returns to. At my table, the mechanics matter as much as the
+fiction.
 
-Stakes put an attachment at risk where the player can see it. She knows what a
-decision could cost and believes the loss can happen, so she weighs the choice
-instead of guessing.[^rehm]
+Stakes put an attachment at risk where the player can see it. She knows the cost
+and believes the loss can happen, so she weighs the choice.[^rehm]
 
 ```mermaid
 flowchart LR
@@ -80,43 +59,35 @@ flowchart LR
     A -->|investment| S["Stakes<br/>what they could lose"]
 ```
 
-A tier grades each pattern by what it builds. Tiers don't decide which patterns
-complete which; the links do.
-
 To place a pattern, ask what the player loses without it. If she stops trusting
 the game, it's contract. If she loses something she has invested in, it's
-attachment. If she can no longer see what a decision could cost, it's stakes. If
-more than one fits, take the loss the player would notice first. A pattern never
-sits in an earlier tier than any of its parents.
+attachment. If she can no longer see the cost of a decision, it's stakes. If
+more than one fits, take the loss the player would notice first.
 
-The tiers also say where to look when play goes flat. Check the contract first
-when players won't invest, and check that something they care about is at risk
-when decisions feel weightless.
+The tiers also say where to look when play goes flat. When players won't invest,
+check the contract first. When decisions feel weightless, check that something
+they care about is at risk.
 
-Over four sessions, a player has restored the inn her character won at cards: a
-new roof, an herb garden, a taproom floor she laid by hand. When the spring melt
+Over four sessions, a player restored the inn her character won at cards --
+planted an herb garden, laid a new taproom floor by hand. When the spring melt
 swells the river, she has her character dig a trench through the garden to turn
-the water away from the inn. The GM tells her a failure with Fear floods the
-taproom,[^baker][^harper] and the table holds its breath. She trusts that a
-failure will cost the floor and nothing more (contract), she laid that floor
-(attachment), and she knows what the roll can cost before she makes it (stakes).
+the water away from the inn. The GM names the cost: Fear floods the taproom on a
+failure,[^baker][^harper] and the table holds its breath. She trusts the failure
+will cost only the floor (contract); she laid that floor (attachment) and knows
+the price of the roll before she makes it (stakes).
 
 ## Reading a pattern
 
-Each pattern page adapts Alexander's form. It opens with the larger patterns it
-completes, and each says what that pattern leaves open, which tells you when to
-reach for this one. The Problem names the forces in tension and what each
-produces when it wins alone. The Solution fixes the relationships that resolve
-them and leaves everything else to the GM, so it takes a new shape each time.
-Collapsed examples show it in play, and the page closes with the smaller
-patterns that complete it.
+The page begins with the parent patterns and their openings. The Problem lists
+the forces in tension and their outcomes in isolation. The Solution specifies
+the right relationship among the forces, so each use takes a new shape. Examples
+follow.
 
-A confidence tag takes the place of Alexander's asterisks and says how sure I am
-that a pattern states the invariant core of its problem. A speculative pattern
+A confidence tag says how sure I am of the invariant core. A speculative pattern
 is one workable arrangement for a real problem. A probable one has worked at my
 table and looks like progress toward an invariant, though other solutions may
-exist. An absolute one states something any good solution to the problem
-contains.[^alexander] On the site, dotted terms show their definitions on hover.
+exist. An absolute one names something any good solution contains.[^alexander]
+On the site, dotted terms show their definitions on hover.
 
 [^alexander]: Alexander, Christopher, Sara Ishikawa, and Murray Silverstein. *A
     Pattern Language: Towns, Buildings, Construction.* Oxford
