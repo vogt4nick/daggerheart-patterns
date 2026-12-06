@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/speculative
+  - kind/generative
   - tier/attachment
 ---
 

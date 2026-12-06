@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/principle
   - srd-principle
   - tier/attachment
 ---
@@ -95,7 +96,7 @@ like. *Help the Players Use the Game* shows him which actions the rules reward,
 so he can start from the fiction.
 ///
 
-/// completed-by | [Bring the Game's Mechanics to Life](bring-the-games-mechanics-to-life.md)
+/// completed-by | [Bring the Game's Mechanics to Life](../generative-patterns/bring-the-games-mechanics-to-life.md)
 
 Between rolls, Hit Points, Stress, Hope and Fear still stand as bare numbers.
 Bring the Game's Mechanics to Life gives each one a sign in the world, and hands

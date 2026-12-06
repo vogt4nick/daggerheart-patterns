@@ -2,12 +2,15 @@
 
 How to draft a pattern page for this site. Terms are defined in
 [PATTERN-LANGUAGE-GLOSSARY.md](PATTERN-LANGUAGE-GLOSSARY.md). The reference
-pattern is [Ask Who Arrived](../src/ask-who-arrived.md). When this guide and
-that page disagree, ask. If you can't ask, follow the guide and flag the
-disagreement.
+pattern is [Ask Who Arrived](../src/generative-patterns/ask-who-arrived.md).
+When this guide and that page disagree, ask. If you can't ask, follow the guide
+and flag the disagreement.
 
 A Daggerheart pattern is a recurring table situation and the GM technique that
 resolves it.
+
+Not every good idea is a pattern. Before drafting, run the kind check in
+[HOW-TO-CHECK-A-PAGES-KIND.md](HOW-TO-CHECK-A-PAGES-KIND.md).
 
 Aim for 250 words of prose, not counting frontmatter, headings, examples,
 diagrams or footnotes: about 30 for the larger patterns, 80 for the Problem, 100
@@ -15,18 +18,27 @@ for the Solution and 40 for the smaller patterns.
 
 ## Page skeleton
 
-One pattern per file in `src/`, named in kebab case after the pattern
-(`ask-who-arrived.md`). SRD principles live there too, tagged `srd-principle`,
-and so do SRD best practices, tagged `srd-best-practice`.
+One page per file, named in kebab case after the pattern (`ask-who-arrived.md`),
+in the directory for its kind tag: `src/generative-patterns/` for
+`kind/generative`, `src/principles/` for `kind/principle` and
+`src/amelioration-patterns/` for `kind/amelioration`. SRD principles and best
+practices live in the same directories, tagged `srd-principle` and
+`srd-best-practice`. Link paths between directories run through `../`.
 
 ```markdown
 ---
 tags:
   - confidence/speculative
+  - kind/generative
   - tier/attachment
 ---
 
 # <Pattern Name>
+
+/// answers | *Pitfall Name*
+
+<Optional: the force-alone outcome from the Problem that this pitfall describes.>
+///
 
 /// completes | *Larger Pattern*
 
@@ -72,9 +84,9 @@ Write it in title case in the H1.
 
 **Confidence tag.** One `confidence/` tag in frontmatter, no asterisks. SRD
 principle pages add `srd-principle`, and SRD best practice pages add
-`srd-best-practice`. Every page also takes one `tier/` tag; no other tags for
-now. `tags_allowed` in zensical.toml enforces the list, and the build fails on
-any other tag.
+`srd-best-practice`. Every page also takes one `kind/` tag and one `tier/` tag;
+no other tags for now. `tags_allowed` in zensical.toml enforces the list, and
+the build fails on any other tag.
 
 - `confidence/speculative`: the problem is real, and this is one workable
     arrangement.
@@ -87,7 +99,8 @@ pattern starts at `speculative`. Start at `probable` only if the technique has
 already worked at the table before being written down. After that, only Nick
 changes a rating, because only he has the table evidence. An agent may propose a
 change but never make one. Raise a rating only after the pattern has held up
-across several sessions.
+across several sessions. Gathering the evidence and putting a change to Nick are
+in [HOW-TO-PROPOSE-A-RATING-CHANGE.md](HOW-TO-PROPOSE-A-RATING-CHANGE.md).
 
 **Tier tag.** Tag each page with the tier it builds. Place it with the test
 under "Contract, attachment, stakes" in the README.
@@ -100,15 +113,39 @@ under "Contract, attachment, stakes" in the README.
 
 Completion never runs back up a tier.
 
-**Larger patterns.** One `completes` block per parent, directly under the H1.
-Title it with the parent's name. In the body, say what the parent's solution
-creates or leaves open, which is when to reach for this pattern. Every pattern
-names at least one parent, and an SRD principle, practice or pitfall counts. The
+**Kind tag.** Tag each page with the kind the kind check gives it
+([HOW-TO-CHECK-A-PAGES-KIND.md](HOW-TO-CHECK-A-PAGES-KIND.md)).
+
+- `kind/principle`: the Solution acts at every roll, in every scene or on
+    everything said at the table, with no narrower context.
+- `kind/generative`: a specific context, forces in tension and a Solution that
+    resolves them.
+- `kind/amelioration`: a pattern whose Solution edits an arrangement already in
+    place that no longer fits.
+
+The `srd-` tags say where a page comes from, and the `kind/` tag says what form
+it has. The two are independent: Ask Questions and Incorporate the Answers is an
+SRD principle of kind pattern, and Gain Your Players' Trust is an SRD practice
+of kind principle.
+
+**Larger patterns.** One `completes` block per parent, under the H1 and any
+`answers` blocks. Title it with the parent's name. In the body, say what the
+parent's solution creates or leaves open, which is when to reach for this
+pattern. Every pattern names at least one parent, and an SRD principle or
+practice counts. A pitfall doesn't; it takes an `answers` block instead. The
 exception is a page for an SRD principle, which may be a root of the language:
 it has no `completes` block, and a lead paragraph cites the SRD and says when to
 use it instead. Links mark completion, not relatedness. Don't link a pattern
 because it's similar or useful nearby, because the site's search and index
 handle discovery. If there are many parents, the word budget flexes.
+
+**Pitfalls.** One `answers` block per pitfall from the core rules that the
+pattern counters, after the H1 and any epigraph, above the `completes` blocks.
+Title it with the pitfall's name in italics, because pitfalls get no pages. In
+the body, name the force-alone outcome from the Problem that the pitfall
+describes, without restating the pitfall. If no outcome matches, the page
+doesn't answer that pitfall. Steps are in
+[HOW-TO-ANSWER-A-PITFALL.md](HOW-TO-ANSWER-A-PITFALL.md).
 
 **Problem.** Name the forces in tension and what each produces when it wins
 alone. Forces are specific to the pattern, so find them in the situation. In Ask
@@ -150,7 +187,9 @@ page, with no heading. Title it with the child's name. In the body, name a
 problem this solution creates or leaves open, and how the child resolves it.
 Count plain detail only when the solution is incomplete without it. Links run
 both ways: the child has a `completes` block for this pattern, and the two
-bodies describe the same problem from either side.
+bodies describe the same problem from either side. Whether a clause of the
+Solution moves to a child is in
+[HOW-TO-SPLIT-OUT-A-CHILD-PATTERN.md](HOW-TO-SPLIT-OUT-A-CHILD-PATTERN.md).
 
 Pages have no discussion section. The examples show the pattern working, and the
 confidence tag says how well it has held up.
@@ -161,9 +200,9 @@ confidence tag says how well it has held up.
 `/// note | Title`), not `!!!` or `???`. Keep the header on one line, even when
 a linked title runs past 80 characters; the mdformat hook leaves it alone. Leave
 a blank line after the header. The hook removes the one before the closing
-`///`. zensical.toml defines `example`, `completes` and `completed-by` as
-collapsible details types, so they render collapsed without options. The link
-blocks get their arrows and colours from `extra.css`.
+`///`. zensical.toml defines `example`, `completes`, `completed-by` and
+`answers` as collapsible details types, so they render collapsed without
+options. The link blocks get their icons and colours from `extra.css`.
 
 **Pronouns.** Give the generic roles on a page (the player, the GM) she and he,
 one each, and keep them for the whole page. Which role gets which is the
@@ -184,14 +223,14 @@ relationships applies unchanged, even in a different situation. Search `src/`
 first. If the field has to change, it's a different pattern. Invent a new name
 only if you can state its solution as one imperative instruction to the GM.
 
-GM principles, practices and pitfalls from the Daggerheart core rules can serve
-as larger patterns, such as
+GM principles and practices from the Daggerheart core rules can serve as larger
+patterns, such as
 [Ask Questions and Incorporate the Answers](ask-questions-and-incorporate-the-answers.md)
-or *Letting Scenes Drag*. Link and italicize them like any other pattern.
-Principles are roots. Practices complete principles, and a practice can complete
-another practice when it makes sense only inside that practice. Cite the SRD
-only on the principle's own page, with a footnote whose definition goes at the
-end of the file:
+or *Cultivate a Curious Table*. Link and italicize them like any other pattern.
+Pitfalls take `answers` blocks and always stay in italics. Principles are roots.
+Practices complete principles, and a practice can complete another practice when
+it makes sense only inside that practice. Cite the SRD only on the principle's
+own page, with a footnote whose definition goes at the end of the file:
 
 ```markdown
 One of the GM principles from the core rules,[^srd] and a root of the language.

@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/generative
   - srd-principle
   - tier/contract
 ---

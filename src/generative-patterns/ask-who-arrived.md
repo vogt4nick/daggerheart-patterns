@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/probable
+  - kind/generative
   - tier/attachment
 ---
 

@@ -27,9 +27,9 @@ reason.
 ## How the patterns fit together
 
 GM techniques depend on one another.
-[Ask Who Arrived](https://vogt4nick.github.io/daggerheart-patterns/patterns/ask-who-arrived/)
+[Ask Who Arrived](https://vogt4nick.github.io/daggerheart-patterns/generative-patterns/ask-who-arrived/)
 works only at a table already following
-[Ask Questions and Incorporate the Answers](https://vogt4nick.github.io/daggerheart-patterns/patterns/ask-questions-and-incorporate-the-answers/),
+[Ask Questions and Incorporate the Answers](https://vogt4nick.github.io/daggerheart-patterns/generative-patterns/ask-questions-and-incorporate-the-answers/),
 and it creates a problem of its own: the player may name someone safe, which
 *Loaded Question* solves. Smaller patterns complete larger ones.[^alexander]
 

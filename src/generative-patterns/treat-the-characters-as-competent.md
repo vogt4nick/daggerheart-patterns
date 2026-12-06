@@ -1,7 +1,7 @@
 ---
 tags:
   - confidence/absolute
-  - srd-best-practice
+  - kind/generative
   - tier/attachment
 ---
 
@@ -10,6 +10,12 @@ tags:
 _If a roll doesn't go well, show how it was impacted by an adversary's prowess,
 environmental factors, or unexpected surprises, rather than the PC's
 incompetence._[^srd]
+
+/// answers | *Undermining the Heroes*
+
+When the dice win alone, the GM narrates a failed roll as a fumble, and the
+player stops believing her build means anything.
+///
 
 /// completes | [Collaborate at All Times, Especially During Conflict](collaborate-at-all-times-especially-during-conflict.md)
 

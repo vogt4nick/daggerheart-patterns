@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/amelioration
   - srd-principle
   - tier/contract
 ---

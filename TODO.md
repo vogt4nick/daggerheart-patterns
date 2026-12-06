@@ -7,7 +7,8 @@ patterns like any other. Completion never runs back up a tier.
 Parents in parentheses are proposed; a pattern without one is a candidate root.
 
 Arrows read "is completed by." Stadiums are SRD principles, rectangles SRD
-practices, rounded boxes our own patterns. ✓ marks a written page.
+practices, rounded boxes our own patterns. Hexagons are SRD pitfalls, and dashed
+arrows read "is answered by." ✓ marks a written page.
 
 ```mermaid
 flowchart LR
@@ -28,7 +29,7 @@ flowchart LR
     subgraph Attachment
         ASK(["Ask Questions and Incorporate the Answers ✓"])
         REF["Re-frame Rather Than Reject ✓"]
-        COMP["Treat the Characters as Competent ✓"]
+        COMP("Treat the Characters as Competent ✓")
         BEF(["Begin and End with the Fiction ✓"])
         FILL(["Fill the World with Life, Wonder, and Danger"])
         CUR["Cultivate a Curious Table"]
@@ -41,7 +42,7 @@ flowchart LR
         AGENCY("Honor PCs' Agency")
     end
     subgraph Stakes
-        ROLL(["Make Every Roll Carry Weight"])
+        ROLL(["Give Every Roll Impact"])
         MOTIVE["Ground the World in Motive"]
         HELP["Help the Players Use the Game"]
         MECH["Bring the Game's Mechanics to Life ✓"]
@@ -53,6 +54,10 @@ flowchart LR
         ANGLE("Give a New Angle a New Roll")
         BREATHE("Let Success Breathe")
     end
+
+    UTH{{"Undermining the Heroes"}}
+
+    UTH -.->|answered by| COMP
 
     COL --> META --> DEEP
     META --> REJ
@@ -89,7 +94,7 @@ it can hurt. Without them, players hold back from investing.*
 
 ### SRD
 
-- [x] Collaborate At All Times, Especially In Conflict *(principle)*
+- [x] Collaborate at All Times, Especially During Conflict *(principle)*
 - [x] Hold On Gently *(principle)*
 - [x] Play To Find Out What Happens *(principle)*
 - [x] Create a Meta Conversation *(practice)* (Collaborate At All Times)
@@ -126,7 +131,6 @@ put at risk.*
 - [x] Ask Questions and Incorporate the Answers *(principle)*
 - [x] Re-frame Rather Than Reject *(practice)* (Hold On Gently; Ask Questions
     and Incorporate the Answers)
-- [x] Treat the Characters as Competent *(practice)* (Collaborate At All Times)
 - [x] Begin and End with the Fiction *(principle)*
 - [ ] Fill the World with Life, Wonder, and Danger *(principle)*
 - [ ] Cultivate a Curious Table *(practice)* (Ask Questions and Incorporate the
@@ -135,6 +139,9 @@ put at risk.*
 
 ### My Own
 
+- [x] **Treat the Characters as Competent.** (Collaborate At All Times): Call
+    for a roll only when pressure could make a competent character fail, and put
+    the cause of any failure in the world. Answers *Undermining the Heroes*.
 - [x] **Celebrate the Player Characters.** (Treat the Characters as Competent;
     Collaborate At All Times): Build problems from the world that call for what
     each character does best, and cheer when the player solves one.
@@ -160,14 +167,14 @@ decision is an informed one and its outcome lands.*
 
 ### SRD
 
-- [ ] Make Every Roll Carry Weight *(principle)*
+- [ ] Give Every Roll Impact *(principle)*
 - [ ] Ground the World in Motive *(practice)* (Fill the World with Life, Wonder,
     and Danger)
 - [ ] Help the Players Use the Game *(practice)* (Begin and End with the
     Fiction; Gain Your Players' Trust)
 - [x] Bring the Game's Mechanics to Life *(practice)* (Begin and End with the
     Fiction)
-- [ ] Keep the Story Moving Forward *(practice)* (Make Every Roll Carry Weight)
+- [ ] Keep the Story Moving Forward *(practice)* (Give Every Roll Impact)
 - [ ] Cut to the Action *(practice)*
 
 ### My Own

@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/generative
   - srd-principle
   - tier/contract
 ---
@@ -81,7 +82,7 @@ and a loaded wagon.
 > hard, and the brute is setting its shoulder for another push. What do you do?
 ///
 
-/// completed-by | [Gain Your Players' Trust](gain-your-players-trust.md)
+/// completed-by | [Gain Your Players' Trust](../principles/gain-your-players-trust.md)
 
 Playing adversaries to win only reads as collaboration if the players believe
 you. Gain Your Players' Trust earns that belief by keeping promises and owning

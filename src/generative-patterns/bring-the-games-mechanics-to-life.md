@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/generative
   - srd-best-practice
   - tier/stakes
 ---
@@ -10,7 +11,7 @@ tags:
 _Set a good example of how fiction and mechanics work together to enhance the
 game experience._[^srd]
 
-/// completes | [Begin and End with the Fiction](begin-and-end-with-the-fiction.md)
+/// completes | [Begin and End with the Fiction](../principles/begin-and-end-with-the-fiction.md)
 
 Begin and End with the Fiction lands each result in the world. Between rolls,
 Hit Points, Stress, Hope and Fear still sit as bare numbers on sheets and in

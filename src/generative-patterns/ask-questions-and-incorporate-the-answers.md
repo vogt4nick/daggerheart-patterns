@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/generative
   - srd-principle
   - tier/attachment
 ---
@@ -88,7 +89,7 @@ A leading question can still dictate the answer or allow a safe one. Loaded
 Question leads with a constraint instead.
 ///
 
-/// completed-by | [Re-frame Rather Than Reject](re-frame-rather-than-reject.md)
+/// completed-by | [Re-frame Rather Than Reject](../amelioration-patterns/re-frame-rather-than-reject.md)
 
 Some answers won't fit the world you've kept for yourself. Re-frame Rather Than
 Reject bends them to fit.

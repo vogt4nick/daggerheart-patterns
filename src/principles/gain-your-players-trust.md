@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/principle
   - srd-best-practice
   - tier/contract
 ---
@@ -9,7 +10,7 @@ tags:
 
 _Act in good faith, follow through on your promises, admit your mistakes._[^srd]
 
-/// completes | [Collaborate at All Times, Especially During Conflict](collaborate-at-all-times-especially-during-conflict.md)
+/// completes | [Collaborate at All Times, Especially During Conflict](../generative-patterns/collaborate-at-all-times-especially-during-conflict.md)
 
 Collaborate at All Times asks the players to believe that a GM who plays their
 enemies to win is still on their side. They can't see her intentions, only what

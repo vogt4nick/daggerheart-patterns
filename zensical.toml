@@ -24,7 +24,9 @@ full_output = "llms-full.txt"
 
 [project.plugins.llmstxt.sections]
 Overview = ["index.md"]
-Patterns = ["patterns/*.md"]
+"Generative Patterns" = ["generative-patterns/*.md"]
+Principles = ["principles/*.md"]
+"Amelioration Patterns" = ["amelioration-patterns/*.md"]
 
 [project.plugins.offline]
 
@@ -36,6 +38,9 @@ tags_allowed = [
   "confidence/absolute",
   "confidence/probable",
   "confidence/speculative",
+  "kind/amelioration",
+  "kind/generative",
+  "kind/principle",
   "srd-best-practice",
   "srd-principle",
   "tier/attachment",
@@ -74,6 +79,7 @@ types = [
   { name = "example", class = "example" },
   { name = "completes", class = "completes" },
   { name = "completed-by", class = "completed-by" },
+  { name = "answers", class = "answers" },
 ]
 
 [project.markdown_extensions.pymdownx.details]

@@ -1,6 +1,7 @@
 ---
 tags:
   - confidence/absolute
+  - kind/amelioration
   - srd-best-practice
   - tier/attachment
 ---
@@ -17,7 +18,7 @@ sometimes contribute something that collides with it, and holding tight alone
 means refusing her.
 ///
 
-/// completes | [Ask Questions and Incorporate the Answers](ask-questions-and-incorporate-the-answers.md)
+/// completes | [Ask Questions and Incorporate the Answers](../generative-patterns/ask-questions-and-incorporate-the-answers.md)
 
 Ask Questions and Incorporate the Answers frames each question so the answer
 fits. Some answers still collide with the world you've kept for yourself, and
